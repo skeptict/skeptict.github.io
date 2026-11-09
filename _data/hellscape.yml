@@ -1,4 +1,4 @@
-last_updated: '2026-11-02'
+last_updated: '2026-11-09'
 pillars:
 - name: Conflict & Violence
   id: conflict
@@ -10,6 +10,10 @@ pillars:
     source_url: https://ucdp.uu.se/
     search_query: armed conflict wars active 2024 2025
     articles:
+    - title: Israel Used  Where Daddy ? AI to Relentlessly Murder Palestinian Journalists
+        and Their Families in Their Homes from October to December
+      url: https://countercurrents.org/2026/11/israel-used-wheres-daddy-ai-to-relentlessly-murder-palestinian-journalists-and-their-families-in-their-homes-from-october-to-december/
+      publication: countercurrents.org
     - title: Clashes with Kurdish and Baluch Armed Groups , How Iran is Keeping its
         Economy Running Amid Blockade and Diplomacy Under Threat of War – NIAC
       url: https://niacouncil.org/clashes-with-kurdish-and-baluch-armed-groups-how-iran-is-keeping-its-economy-running-amid-blockade-and-diplomacy-under-threat-of-war/
@@ -17,10 +21,6 @@ pillars:
     - title: Technology , War , and the Limits of Innovation Power in the Middle East
       url: https://www.washingtoninstitute.org/policy-analysis/technology-war-and-limits-innovation-power-middle-east
       publication: washingtoninstitute.org
-    - title: Who Gadi Eisenkot , former Israeli top cop and Netanyahu key rival in
-        upcoming elections
-      url: https://www.presstv.co.uk/Detail/2026/10/21/778858/who-gadi-eisenkot-former-israeli-top-cop-netanyahu-key-rival-elections
-      publication: presstv.co.uk
   - label: Conflict deaths (2024)
     value: ~220,000
     note: UCDP estimate
@@ -205,10 +205,6 @@ pillars:
     - title: 'Rich Van Dellen : Risk from nuclear weapons continues to grow'
       url: https://www.postbulletin.com/opinion/columns/rich-van-dellen-risk-from-nuclear-weapons-continues-to-grow
       publication: postbulletin.com
-    - title: 85 seconds to midnight  – The real reason super powers fear and buy nuclear
-        weapons at the same time
-      url: https://www.bankingnews.gr/diethni/articles/890150/85-seconds-to-midnight-the-real-reason-super-powers-fear-and-buy-nuclear-weapons-at-the-same-time
-      publication: bankingnews.gr
   - label: Nuclear states on heightened alert
     value: '3'
     note: US, Russia, China
