@@ -1,4 +1,4 @@
-last_updated: '2026-11-16'
+last_updated: '2026-11-23'
 pillars:
 - name: Conflict & Violence
   id: conflict
@@ -226,9 +226,9 @@ pillars:
     source_url: https://cyberpeaceinstitute.org/
     search_query: cyberattack critical infrastructure power grid hospital 2024 2025
     articles:
-    - title: Health care cyberattacks expose a critical national security failure
-      url: https://kevinmd.com/2026/03/health-care-cyberattacks-expose-a-critical-national-security-failure.html
-      publication: kevinmd.com
+    - title: Blackouts Reveal How Fragile Society Really Is
+      url: https://www.zerohedge.com/energy/blackouts-reveal-how-fragile-society-really
+      publication: zerohedge.com
 counter_hell:
   label: Meanwhile, not everything is getting worse
   items:
