@@ -1,4 +1,4 @@
-last_updated: '2026-12-07'
+last_updated: '2026-12-15'
 pillars:
 - name: Conflict & Violence
   id: conflict
@@ -43,15 +43,16 @@ pillars:
     source_url: https://www.unhcr.org/global-trends
     search_query: refugees displaced people conflict 2024 UNHCR
     articles:
-    - title: Sudanese Refugees Face a Shrinking World of Safety
-      url: https://allafrica.com/stories/202610210015.html
-      publication: allafrica.com
-    - title: Ten Challenges to Syrian Refugee Returns - Refugees International
-      url: https://www.refugeesinternational.org/reports-briefs/ten-challenges-to-syrian-refugee-returns/
-      publication: refugeesinternational.org
-    - title: 'Yemen , October 2026 Monthly Forecast : Security Council Report'
-      url: https://www.securitycouncilreport.org/monthly-forecast/2026-10/yemen-91.php
-      publication: securitycouncilreport.org
+    - title: Imran Riza | Seeking a New Day in Lebanon ( S14 - E3 )
+      url: https://www.un.org/en/awake-at-night/s14-imran-riza-seeking-a-new-day-in-lebanon
+      publication: un.org
+    - title: 4 Million Syrians Return Home With Security Improving , UN Says
+      url: https://www.rttnews.com/story.aspx?Id=3721755
+      publication: rttnews.com
+    - title: Arab News | Syrian returns near 4 million as UN warns of mounting strain
+        and falling aid
+      url: https://www.arabnews.com/middle-east/syrian-returns-near-4-million-as-un-warns-of-mounting-strain-and-falling-aid-3015683
+      publication: arabnews.com
 - name: Humanitarian Crisis
   id: humanitarian
   trend: up
