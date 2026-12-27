@@ -577,109 +577,74 @@ a:hover { color: var(--text); }
 /* ============================================================
    Hellscape page (newspaper-data styling)
    ============================================================ */
-.hell-intro {
-  max-width: 640px;
-  margin: 0 0 36px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid var(--border);
+.hell-top {
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start;
+  padding-bottom: 28px; border-bottom: 1px solid var(--border);
 }
 .hell-intro h1 {
-  font-family: var(--sans);
-  font-size: 36px;
-  font-weight: 700;
-  letter-spacing: -0.018em;
-  margin-bottom: 12px;
+  font-family: var(--sans); font-size: 36px; font-weight: 700;
+  line-height: 1.12; letter-spacing: -0.018em; margin-bottom: 12px;
 }
-.hell-intro p {
-  font-family: var(--sans);
-  font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--muted-2);
-  margin-bottom: 6px;
+.hell-intro p { font-size: 15px; line-height: 1.6; color: var(--muted-2); margin-bottom: 8px; max-width: 58ch; }
+.hell-intro .last-updated, .hell-small, .metric-source, .metric-asof {
+  font-family: var(--mono); font-size: 11.5px; line-height: 1.5; letter-spacing: 0.02em; color: var(--muted-2);
 }
-.hell-intro .last-updated {
-  margin-top: 14px;
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.10em;
-  color: var(--muted);
-  text-transform: uppercase;
-}
+.hell-tally { display: grid; grid-template-columns: repeat(4, auto); gap: 20px; justify-content: start; margin: 22px 0 18px; }
+.hell-tally div { display: flex; flex-direction: column-reverse; }
+.hell-tally dt { font-family: var(--mono); font-size: 11.5px; color: var(--muted-2); }
+.hell-tally dd { font-family: var(--mono); font-size: 34px; font-weight: 500; line-height: 1.1; color: var(--text); }
+.hell-tally .is-worse dt { color: var(--red); }
+.hell-tally .is-better dt { color: var(--green); }
+.hell-brief { background: var(--surf-1); border-left: 2px solid var(--brass); padding: 20px 24px; }
+.hell-brief h2, .hell-changes h2 { font-size: 18px; font-weight: 700; color: var(--brass); margin-bottom: 12px; }
+.hell-brief ul, .hell-changes ul, .hell-news ul, .counter-hell ul { list-style: none; }
+.hell-brief li { font-size: 14.5px; line-height: 1.55; margin-bottom: 10px; }
+.hell-brief li a, .counter-hell li a { font-family: var(--mono); font-size: 11.5px; white-space: nowrap; }
+.hell-changes { padding: 22px 0; border-bottom: 1px solid var(--border); }
+.hell-changes li { font-size: 14px; line-height: 1.6; color: var(--muted-2); }
+.hell-changes strong { color: var(--text); }
+.hell-changes .when { font-family: var(--mono); font-size: 11.5px; margin-right: 8px; }
 
-.pillar { padding: 26px 0; border-bottom: 1px solid var(--border); }
-.pillar:last-of-type { border-bottom: none; }
-.pillar-header {
-  display: flex; align-items: baseline; gap: 14px;
-  margin-bottom: 18px;
-}
-.pillar-header h2 {
-  font-family: var(--sans); font-size: 22px; font-weight: 700;
-  color: var(--text); letter-spacing: -0.012em;
-}
-.trend {
-  font-family: var(--mono); font-size: 10px; font-weight: 500;
-  letter-spacing: 0.14em; text-transform: uppercase;
-}
+.pillar { padding: 30px 0 28px; border-bottom: 1px solid var(--border-2); }
+.pillar-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin-bottom: 8px; }
+.pillar-header h2 { font-size: 24px; font-weight: 700; letter-spacing: -0.012em; }
+.pillar-header .hell-small span { margin-right: 12px; }
 .trend-up { color: var(--red); }
 .trend-down { color: var(--green); }
-.trend-stable { color: var(--muted); }
+.is-due, .hell-intro .is-due { color: var(--orange); }
 
 .metric {
-  display: grid;
-  grid-template-columns: 160px 1fr;
-  gap: 24px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--border);
+  display: grid; grid-template-columns: 170px minmax(0, 1fr) 140px; gap: 24px;
+  padding: 18px 0; border-bottom: 1px solid var(--border);
 }
-.metric:last-child { border-bottom: none; }
-.metric-value {
-  font-family: var(--mono);
-  font-size: 26px;
-  font-weight: 500;
-  color: var(--brass);
-  letter-spacing: -0.01em;
-  line-height: 1.1;
-}
-.metric-label {
-  display: block;
-  font-family: var(--mono); font-size: 10px; font-weight: 500;
-  letter-spacing: 0.10em; text-transform: uppercase;
-  color: var(--text); margin-bottom: 4px;
-}
-.metric-source {
-  display: block;
-  font-family: var(--mono); font-size: 10px;
-  color: var(--muted); margin-bottom: 10px; letter-spacing: 0.04em;
-}
-.metric-source a { color: var(--muted-2); border-bottom: 1px solid var(--border-2); }
-.metric-source a:hover { color: var(--brass); }
-.metric-articles { list-style: none; }
-.metric-articles li {
-  font-family: var(--sans); font-size: 13px; line-height: 1.5;
-  margin-bottom: 4px;
-}
-.metric-articles a { color: var(--text); border-bottom: 1px solid var(--border); }
-.metric-articles a:hover { color: var(--brass); border-bottom-color: var(--brass-dim); }
-.article-pub {
-  font-family: var(--mono); font-size: 10px;
-  color: var(--muted); margin-left: 6px; letter-spacing: 0.04em;
-}
-.counter-hell {
-  margin-top: 36px; padding-top: 28px;
-  border-top: 2px solid var(--brass-dim);
-}
-.counter-hell h2 {
-  font-family: var(--sans); font-size: 22px; font-weight: 700;
-  margin-bottom: 16px; color: var(--brass);
-}
-.counter-hell ul { list-style: none; }
+.metric-value { font-family: var(--mono); font-size: 27px; font-weight: 500; color: var(--brass); letter-spacing: -0.02em; line-height: 1.1; }
+.metric-asof { display: block; margin-top: 6px; font-weight: 400; }
+.metric-body h3 { font-size: 16px; font-weight: 700; line-height: 1.35; margin-bottom: 3px; }
+.metric-body p { font-size: 14px; line-height: 1.55; color: var(--muted-2); max-width: 68ch; }
+.metric-body .metric-change { color: var(--text); margin-bottom: 3px; }
+.metric-change span { font-weight: 700; margin-right: 6px; }
+.metric-body .metric-source { font-size: 11.5px; margin-top: 7px; max-width: none; }
+.metric-source a { margin-right: 12px; }
+.metric-spark svg { display: block; width: 132px; height: 34px; }
+.metric-spark polyline { fill: none; stroke: var(--muted-2); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.metric-spark circle { fill: var(--brass); stroke: var(--bg); stroke-width: 2; }
+.metric-spark .ends { display: flex; justify-content: space-between; width: 132px; font-family: var(--mono); font-size: 10.5px; color: var(--muted-2); }
+
+.hell-news { padding-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 36px; }
+.hell-news h3 { font-size: 14px; font-weight: 700; color: var(--brass); margin-bottom: 8px; }
+.hell-news li { margin-bottom: 12px; }
+.hell-news li a { display: block; font-size: 14.5px; line-height: 1.4; color: var(--text); }
+.hell-news li a:hover { color: var(--brass); }
+
+.counter-hell { margin-top: 36px; padding-top: 28px; border-top: 2px solid var(--brass-dim); }
+.counter-hell h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; color: var(--brass); }
 .counter-hell li {
-  font-family: var(--sans); font-size: 14px; line-height: 1.55;
-  color: var(--muted-2);
-  padding: 8px 0 8px 16px;
-  border-left: 2px solid var(--brass-dim);
-  margin-bottom: 6px;
+  font-size: 14.5px; line-height: 1.55; color: var(--text); max-width: 78ch;
+  padding: 8px 0 8px 16px; border-left: 2px solid var(--brass-dim); margin-bottom: 6px;
 }
+.hell-how { margin-top: 32px; }
+.hell-how summary { font-size: 14.5px; color: var(--brass); cursor: pointer; }
+.hell-how p { font-size: 14px; line-height: 1.6; color: var(--muted-2); max-width: 72ch; margin-top: 10px; }
 
 /* ============================================================
    Site footer
@@ -722,11 +687,15 @@ a:hover { color: var(--text); }
   .grid { grid-template-columns: 1fr 1fr; }
   .strip { grid-template-columns: 1fr 1fr; }
   .modes .right { display: none; }
+  .hell-top { grid-template-columns: 1fr; gap: 24px; }
   .metric { grid-template-columns: 1fr; gap: 8px; }
+  .metric-spark:empty { display: none; }
 }
 @media (max-width: 560px) {
   .grid { grid-template-columns: 1fr; }
   .strip { grid-template-columns: 1fr; }
+  .hell-news { grid-template-columns: 1fr; }
+  .hell-tally { grid-template-columns: 1fr 1fr; }
   .lead h2 { font-size: 24px; }
   .article-headline { font-size: 26px; }
   .prose { font-size: 16px; }

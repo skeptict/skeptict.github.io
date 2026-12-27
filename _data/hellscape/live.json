@@ -1,0 +1,1034 @@
+{
+ "about": "Written by .github/scripts/update_hellscape.py. Don't edit by hand.",
+ "checked": "2026-12-27",
+ "checked_text": "Dec 27, 2026",
+ "totals": {
+  "worse": 8,
+  "better": 2,
+  "flat": 4,
+  "none": 2,
+  "due": 0
+ },
+ "metrics": {
+  "conflicts": {
+   "value": "65",
+   "as_of": "2025",
+   "change": "Up from 59 in 2024",
+   "verdict": "worse",
+   "extra": "",
+   "status": "Updates itself, last read Dec 27, 2026",
+   "due": false,
+   "auto": true,
+   "spark": {
+    "points": "4.0,30.0 12.3,25.4 20.5,28.5 28.8,23.9 37.1,18.5 45.3,12.4 53.6,12.4 61.9,12.4 70.1,13.9 78.4,10.1 86.7,10.1 94.9,12.4 103.2,10.9 111.5,8.6 119.7,8.6 128.0,4.0",
+    "x": 128.0,
+    "y": 4.0,
+    "from": "2010",
+    "to": "2025",
+    "text": "From 31 (2010) to 65 (2025). Highest: 65 (2025)."
+   }
+  },
+  "deaths": {
+   "value": "244,600",
+   "as_of": "2025",
+   "change": "Up from 187,000 in 2024",
+   "verdict": "worse",
+   "extra": "Preliminary count for November 2026: 10,500 deaths.",
+   "status": "Updates itself, last read Dec 27, 2026",
+   "due": false,
+   "auto": true,
+   "spark": {
+    "points": "4.0,30.0 12.3,29.3 20.5,24.8 28.8,22.6 37.1,19.3 45.3,21.1 53.6,22.5 61.9,22.8 70.1,25.0 78.4,26.0 86.7,23.7 94.9,11.6 103.2,4.0 111.5,17.6 119.7,15.9 128.0,10.7",
+    "x": 128.0,
+    "y": 10.7,
+    "from": "2010",
+    "to": "2025",
+    "text": "From 34,206 (2010) to 244,579 (2025). Highest: 316,895 (2022)."
+   }
+  },
+  "newly_displaced": {
+   "value": "32.3M",
+   "as_of": "2025",
+   "change": "Up from 20.1M in 2024",
+   "verdict": "worse",
+   "extra": "",
+   "status": "Yearly, in May. Next expected May 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "displaced": {
+   "value": "118.2M",
+   "as_of": "June 2026",
+   "change": "Little changed: 117.8M at the end of 2025",
+   "verdict": "flat",
+   "extra": "",
+   "status": "Twice a year, June and November. Next expected Jun 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "hunger": {
+   "value": "266M",
+   "as_of": "2025",
+   "change": "Was 295M in 2024",
+   "verdict": "none",
+   "extra": "",
+   "status": "Yearly, in April or May. Next expected May 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "in_need": {
+   "value": "234M",
+   "as_of": "outlook for 2027",
+   "change": "Little changed: 239M in the 2026 outlook",
+   "verdict": "flat",
+   "extra": "",
+   "status": "Yearly, in December. Next expected Dec 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "temperature": {
+   "value": "+1.58°C",
+   "as_of": "to Dec 25, 2026",
+   "change": "Up from +1.48°C in the 12 months before",
+   "verdict": "worse",
+   "extra": "The last 30 days ran 0.97°C above the 1991–2020 average for the season.",
+   "status": "Updates itself, last read Dec 27, 2026",
+   "due": false,
+   "auto": true,
+   "spark": {
+    "points": "4.0,18.6 9.4,17.5 14.8,23.4 20.2,22.7 25.6,24.5 31.0,27.1 36.3,28.9 41.7,30.0 47.1,28.5 52.5,22.3 57.9,20.8 63.3,22.7 68.7,28.5 74.1,27.8 79.5,26.7 84.9,27.1 90.3,27.4 95.7,26.3 101.0,26.0 106.4,21.9 111.8,15.4 117.2,16.5 122.6,13.5 128.0,4.0",
+    "x": 128.0,
+    "y": 4.0,
+    "from": "Dec 2024",
+    "to": "Nov 2026",
+    "text": "From 1.64 (Dec 2024) to 2.04 (Nov 2026). Highest: 2.04 (Nov 2026)."
+   }
+  },
+  "disasters": {
+   "value": "358",
+   "as_of": "2025",
+   "change": "Down from 393 in 2024",
+   "verdict": "better",
+   "extra": "",
+   "status": "Yearly, in spring. Next expected May 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "losses": {
+   "value": "$224B",
+   "as_of": "2025",
+   "change": "Down from $368B in 2024",
+   "verdict": "better",
+   "extra": "",
+   "status": "Twice a year, January and July. Next expected Jan 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "coups": {
+   "value": "1",
+   "as_of": "2026, to Aug 29",
+   "change": "Was 3 in all of 2025",
+   "verdict": "none",
+   "extra": "2026: Niger (failed). 2025: Guinea-Bissau (succeeded), Benin (failed), Madagascar (succeeded).",
+   "status": "Updates itself, last read Dec 27, 2026",
+   "due": false,
+   "auto": true,
+   "spark": {
+    "points": "4.0,22.6 16.4,26.3 28.8,26.3 41.2,30.0 53.6,22.6 66.0,26.3 78.4,4.0 90.8,15.1 103.2,18.9 115.6,22.6 128.0,18.9",
+    "x": 128.0,
+    "y": 18.9,
+    "from": "2015",
+    "to": "2025",
+    "text": "From 2 (2015) to 3 (2025). Highest: 7 (2021)."
+   }
+  },
+  "shutdowns": {
+   "value": "313",
+   "as_of": "2025",
+   "change": "Up from 304 in 2024",
+   "verdict": "worse",
+   "extra": "",
+   "status": "Yearly, in spring. Next expected Apr 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "autocratizing": {
+   "value": "44",
+   "as_of": "2025",
+   "change": "Little changed: 45 in 2024",
+   "verdict": "flat",
+   "extra": "",
+   "status": "Yearly, in March. Next expected Mar 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "clock": {
+   "value": "85 sec",
+   "as_of": "January 2026",
+   "change": "Down from 89 sec in January 2025",
+   "verdict": "worse",
+   "extra": "",
+   "status": "Yearly, in late January. Next expected Jan 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "warheads": {
+   "value": "2,100+",
+   "as_of": "January 2026",
+   "change": "Little changed: about 2,100 in January 2025",
+   "verdict": "flat",
+   "extra": "",
+   "status": "Yearly, in June. Next expected Jun 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "ebola": {
+   "value": "13,759",
+   "as_of": "Dec 21, 2026",
+   "change": "Up from 13,346 on Dec 14",
+   "verdict": "worse",
+   "extra": "",
+   "status": "Weekly, by hand while it lasts. Next expected Jan 2027",
+   "due": false,
+   "auto": false,
+   "spark": null
+  },
+  "kev": {
+   "value": "384",
+   "as_of": "to Dec 23, 2026",
+   "change": "Up from 245 in the 12 months before",
+   "verdict": "worse",
+   "extra": "",
+   "status": "Updates itself, last read Dec 27, 2026",
+   "due": false,
+   "auto": true,
+   "spark": {
+    "points": "4.0,29.8 13.5,27.8 23.1,26.6 32.6,30.0 42.2,29.4 51.7,28.3 61.2,24.4 70.8,20.7 80.3,22.3 89.8,21.0 99.4,21.1 108.9,19.1 118.5,13.5 128.0,4.0",
+    "x": 128.0,
+    "y": 4.0,
+    "from": "the year to Sep 2023",
+    "to": "the year to Dec 2026",
+    "text": "From 173 (the year to Sep 2023) to 384 (the year to Dec 2026). Highest: 384 (the year to Dec 2026)."
+   }
+  }
+ },
+ "pillars": {
+  "conflict": {
+   "worse": 3,
+   "better": 0,
+   "flat": 0,
+   "none": 0,
+   "count": 3,
+   "headlines": [
+    {
+     "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in",
+     "publication": "Al Jazeera",
+     "date": "2026-12-27",
+     "date_text": "Dec 27",
+     "subscription": false
+    },
+    {
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "publication": "NPR",
+     "date": "2026-12-26",
+     "date_text": "Dec 26",
+     "subscription": false
+    },
+    {
+     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+     "publication": "New York Times",
+     "date": "2026-12-26",
+     "date_text": "Dec 26",
+     "subscription": true
+    },
+    {
+     "title": "Space: the final frontier of war",
+     "url": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
+     "publication": "The Economist",
+     "date": "2026-12-10",
+     "date_text": "Dec 10",
+     "subscription": true
+    }
+   ],
+   "analysis": [
+    {
+     "title": "Houthis’ Missile Kills 2 in Riyadh, as their Troops advance on Taiz: Saudi Setbacks",
+     "url": "https://www.juancole.com/2026/12/houthis-missile-setbacks.html",
+     "publication": "Informed Comment",
+     "date": "2026-12-27",
+     "date_text": "Dec 27",
+     "subscription": false
+    },
+    {
+     "title": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
+     "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+     "publication": "Crisis Group",
+     "date": "2026-12-18",
+     "date_text": "Dec 18",
+     "subscription": false
+    }
+   ]
+  },
+  "humanitarian": {
+   "worse": 0,
+   "better": 0,
+   "flat": 2,
+   "none": 1,
+   "count": 3,
+   "headlines": [
+    {
+     "title": "Gaza’s displaced children share their wishes for 2027",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027",
+     "publication": "Al Jazeera",
+     "date": "2026-12-27",
+     "date_text": "Dec 27",
+     "subscription": false
+    },
+    {
+     "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+     "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+     "publication": "New York Times",
+     "date": "2026-12-26",
+     "date_text": "Dec 26",
+     "subscription": true
+    },
+    {
+     "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+     "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+     "publication": "New York Times",
+     "date": "2026-12-25",
+     "date_text": "Dec 25",
+     "subscription": true
+    },
+    {
+     "title": "In Honduras, Trump’s deportation policies leave dozens dead",
+     "url": "https://www.thenewhumanitarian.org/news-feature/2026/12/21/honduras-trumps-deportation-policies-leave-dozens-dead",
+     "publication": "The New Humanitarian",
+     "date": "2026-12-21",
+     "date_text": "Dec 21",
+     "subscription": false
+    }
+   ],
+   "analysis": [
+    {
+     "title": "The Coming Cuban Humanitarian Crisis",
+     "url": "https://zeihan.com/the-coming-cuban-humanitarian-crisis/",
+     "publication": "Peter Zeihan",
+     "date": "2026-12-24",
+     "date_text": "Dec 24",
+     "subscription": false
+    }
+   ]
+  },
+  "climate": {
+   "worse": 1,
+   "better": 2,
+   "flat": 0,
+   "none": 0,
+   "count": 3,
+   "headlines": [
+    {
+     "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+     "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+     "publication": "New York Times",
+     "date": "2026-12-25",
+     "date_text": "Dec 25",
+     "subscription": true
+    },
+    {
+     "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+     "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+     "publication": "Inside Climate News",
+     "date": "2026-12-23",
+     "date_text": "Dec 23",
+     "subscription": false
+    },
+    {
+     "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+     "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+     "publication": "New York Times",
+     "date": "2026-12-22",
+     "date_text": "Dec 22",
+     "subscription": true
+    },
+    {
+     "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+     "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+     "publication": "Carbon Brief",
+     "date": "2026-12-18",
+     "date_text": "Dec 18",
+     "subscription": false
+    }
+   ],
+   "analysis": [
+    {
+     "title": "Franken-Climate: Mild Holiday Season on Track to Cap Hottest Year in U.S. in 132 Years of Records",
+     "url": "https://www.juancole.com/2026/12/franken-climate-holiday.html",
+     "publication": "Informed Comment",
+     "date": "2026-12-26",
+     "date_text": "Dec 26",
+     "subscription": false
+    }
+   ]
+  },
+  "governance": {
+   "worse": 1,
+   "better": 0,
+   "flat": 1,
+   "none": 1,
+   "count": 3,
+   "headlines": [
+    {
+     "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans",
+     "publication": "Al Jazeera",
+     "date": "2026-12-27",
+     "date_text": "Dec 27",
+     "subscription": false
+    },
+    {
+     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "publication": "NPR",
+     "date": "2026-12-27",
+     "date_text": "Dec 27",
+     "subscription": false
+    },
+    {
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "publication": "New York Times",
+     "date": "2026-12-26",
+     "date_text": "Dec 26",
+     "subscription": true
+    },
+    {
+     "title": "Through the Windows darkly: new malware targets families and colleagues of Azerbaijani political prisoners",
+     "url": "https://www.accessnow.org/azerbaijan-malware/",
+     "publication": "Access Now",
+     "date": "2026-12-01",
+     "date_text": "Dec 1",
+     "subscription": false
+    }
+   ],
+   "analysis": [
+    {
+     "title": "The fatal flaw of authoritarian governments",
+     "url": "https://www.gzeromedia.com/video/gzero-world-clips/the-fatal-flaw-of-authoritarian-governments-or-gzero-world",
+     "publication": "GZERO Media",
+     "date": "2026-12-21",
+     "date_text": "Dec 21",
+     "subscription": false
+    },
+    {
+     "title": "What It Means to Secure Elections",
+     "url": "https://www.theatlantic.com/podcasts/2026/11/what-it-means-to-secure-elections/689048/",
+     "publication": "Anne Applebaum, The Atlantic",
+     "date": "2026-11-24",
+     "date_text": "Nov 24",
+     "subscription": true
+    }
+   ]
+  },
+  "catastrophic": {
+   "worse": 3,
+   "better": 0,
+   "flat": 1,
+   "none": 0,
+   "count": 4,
+   "headlines": [
+    {
+     "title": "Ebola cases soar to 14,000 in DR Congo",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+     "publication": "Al Jazeera",
+     "date": "2026-12-27",
+     "date_text": "Dec 27",
+     "subscription": false
+    },
+    {
+     "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "publication": "The Record",
+     "date": "2026-12-23",
+     "date_text": "Dec 23",
+     "subscription": false
+    },
+    {
+     "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+     "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+     "publication": "The Record",
+     "date": "2026-12-23",
+     "date_text": "Dec 23",
+     "subscription": false
+    },
+    {
+     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+     "publication": "Krebs on Security",
+     "date": "2026-12-16",
+     "date_text": "Dec 16",
+     "subscription": false
+    }
+   ],
+   "analysis": [
+    {
+     "title": "Only AI Can Govern AI",
+     "url": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
+     "publication": "Foreign Affairs",
+     "date": "2026-12-16",
+     "date_text": "Dec 16",
+     "subscription": true
+    },
+    {
+     "title": "Why the Next Bioterrorists May Not Make the Same Mistakes as Aum Shinrikyo",
+     "url": "https://warontherocks.com/why-the-next-bioterrorists-may-not-make-the-same-mistakes-as-aum-shinrikyo/",
+     "publication": "War on the Rocks",
+     "date": "2026-11-20",
+     "date_text": "Nov 20",
+     "subscription": false
+    }
+   ]
+  }
+ },
+ "readings": {
+  "owid_conflicts": {
+   "value": "65",
+   "num": 65,
+   "as_of": "2025",
+   "previous": {
+    "as_of": "2024",
+    "num": 59,
+    "value": "59"
+   },
+   "history": [
+    [
+     "2010",
+     31
+    ],
+    [
+     "2011",
+     37
+    ],
+    [
+     "2012",
+     33
+    ],
+    [
+     "2013",
+     39
+    ],
+    [
+     "2014",
+     46
+    ],
+    [
+     "2015",
+     54
+    ],
+    [
+     "2016",
+     54
+    ],
+    [
+     "2017",
+     54
+    ],
+    [
+     "2018",
+     52
+    ],
+    [
+     "2019",
+     57
+    ],
+    [
+     "2020",
+     57
+    ],
+    [
+     "2021",
+     54
+    ],
+    [
+     "2022",
+     56
+    ],
+    [
+     "2023",
+     59
+    ],
+    [
+     "2024",
+     59
+    ],
+    [
+     "2025",
+     65
+    ]
+   ],
+   "read": "2026-12-27"
+  },
+  "owid_deaths": {
+   "value": "244,600",
+   "num": 244579,
+   "as_of": "2025",
+   "previous": {
+    "as_of": "2024",
+    "num": 187023,
+    "value": "187,000"
+   },
+   "history": [
+    [
+     "2010",
+     34206
+    ],
+    [
+     "2011",
+     41925
+    ],
+    [
+     "2012",
+     90692
+    ],
+    [
+     "2013",
+     114777
+    ],
+    [
+     "2014",
+     150883
+    ],
+    [
+     "2015",
+     131171
+    ],
+    [
+     "2016",
+     115819
+    ],
+    [
+     "2017",
+     112537
+    ],
+    [
+     "2018",
+     88225
+    ],
+    [
+     "2019",
+     77244
+    ],
+    [
+     "2020",
+     102763
+    ],
+    [
+     "2021",
+     233754
+    ],
+    [
+     "2022",
+     316895
+    ],
+    [
+     "2023",
+     169400
+    ],
+    [
+     "2024",
+     187023
+    ],
+    [
+     "2025",
+     244579
+    ]
+   ],
+   "read": "2026-12-27"
+  },
+  "climate_pulse": {
+   "value": "+1.58°C",
+   "num": 1.584,
+   "as_of": "to Dec 25, 2026",
+   "previous": {
+    "as_of": "the 12 months before",
+    "num": 1.478,
+    "value": "+1.48°C"
+   },
+   "history": [
+    [
+     "Dec 2024",
+     1.64
+    ],
+    [
+     "Jan 2025",
+     1.67
+    ],
+    [
+     "Feb 2025",
+     1.51
+    ],
+    [
+     "Mar 2025",
+     1.53
+    ],
+    [
+     "Apr 2025",
+     1.48
+    ],
+    [
+     "May 2025",
+     1.41
+    ],
+    [
+     "Jun 2025",
+     1.36
+    ],
+    [
+     "Jul 2025",
+     1.33
+    ],
+    [
+     "Aug 2025",
+     1.37
+    ],
+    [
+     "Sep 2025",
+     1.54
+    ],
+    [
+     "Oct 2025",
+     1.58
+    ],
+    [
+     "Nov 2025",
+     1.53
+    ],
+    [
+     "Dec 2025",
+     1.37
+    ],
+    [
+     "Jan 2026",
+     1.39
+    ],
+    [
+     "Feb 2026",
+     1.42
+    ],
+    [
+     "Mar 2026",
+     1.41
+    ],
+    [
+     "Apr 2026",
+     1.4
+    ],
+    [
+     "May 2026",
+     1.43
+    ],
+    [
+     "Jun 2026",
+     1.44
+    ],
+    [
+     "Jul 2026",
+     1.55
+    ],
+    [
+     "Aug 2026",
+     1.73
+    ],
+    [
+     "Sep 2026",
+     1.7
+    ],
+    [
+     "Oct 2026",
+     1.78
+    ],
+    [
+     "Nov 2026",
+     2.04
+    ]
+   ],
+   "extra": "The last 30 days ran 0.97°C above the 1991–2020 average for the season.",
+   "read": "2026-12-27"
+  },
+  "coups": {
+   "value": "1",
+   "num": 1,
+   "as_of": "2026, to Aug 29",
+   "previous": {
+    "as_of": "all of 2025",
+    "num": 3,
+    "value": "3"
+   },
+   "history": [
+    [
+     "2015",
+     2
+    ],
+    [
+     "2016",
+     1
+    ],
+    [
+     "2017",
+     1
+    ],
+    [
+     "2018",
+     0
+    ],
+    [
+     "2019",
+     2
+    ],
+    [
+     "2020",
+     1
+    ],
+    [
+     "2021",
+     7
+    ],
+    [
+     "2022",
+     4
+    ],
+    [
+     "2023",
+     3
+    ],
+    [
+     "2024",
+     2
+    ],
+    [
+     "2025",
+     3
+    ]
+   ],
+   "extra": "2026: Niger (failed). 2025: Guinea-Bissau (succeeded), Benin (failed), Madagascar (succeeded).",
+   "read": "2026-12-27"
+  },
+  "kev": {
+   "value": "384",
+   "num": 384,
+   "as_of": "to Dec 23, 2026",
+   "previous": {
+    "as_of": "the 12 months before",
+    "num": 245,
+    "value": "245"
+   },
+   "history": [
+    [
+     "the year to Sep 2023",
+     173
+    ],
+    [
+     "the year to Dec 2023",
+     189
+    ],
+    [
+     "the year to Mar 2024",
+     199
+    ],
+    [
+     "the year to Jun 2024",
+     171
+    ],
+    [
+     "the year to Sep 2024",
+     176
+    ],
+    [
+     "the year to Dec 2024",
+     185
+    ],
+    [
+     "the year to Mar 2025",
+     217
+    ],
+    [
+     "the year to Jun 2025",
+     247
+    ],
+    [
+     "the year to Sep 2025",
+     234
+    ],
+    [
+     "the year to Dec 2025",
+     245
+    ],
+    [
+     "the year to Mar 2026",
+     244
+    ],
+    [
+     "the year to Jun 2026",
+     260
+    ],
+    [
+     "the year to Sep 2026",
+     306
+    ],
+    [
+     "the year to Dec 2026",
+     384
+    ]
+   ],
+   "read": "2026-12-27"
+  }
+ },
+ "ucdp_months": {
+  "2026-10": 13156,
+  "2026-11": 10466
+ },
+ "sources": [
+  {
+   "name": "UCDP conflicts (Our World in Data)",
+   "ok": true
+  },
+  {
+   "name": "UCDP deaths (Our World in Data)",
+   "ok": true
+  },
+  {
+   "name": "Copernicus Climate Pulse",
+   "ok": true
+  },
+  {
+   "name": "Powell & Thyne coups",
+   "ok": false
+  },
+  {
+   "name": "CISA exploited vulnerabilities",
+   "ok": true
+  },
+  {
+   "name": "UCDP monthly deaths (preliminary)",
+   "ok": true
+  },
+  {
+   "name": "New York Times headlines (world)",
+   "ok": true
+  },
+  {
+   "name": "New York Times headlines (climate)",
+   "ok": true
+  },
+  {
+   "name": "New York Times headlines (Asia Pacific)",
+   "ok": true
+  },
+  {
+   "name": "The Economist headlines",
+   "ok": true
+  },
+  {
+   "name": "NPR headlines",
+   "ok": true
+  },
+  {
+   "name": "Al Jazeera headlines",
+   "ok": true
+  },
+  {
+   "name": "The Guardian headlines",
+   "ok": false
+  },
+  {
+   "name": "Crisis Group headlines",
+   "ok": true
+  },
+  {
+   "name": "War on the Rocks headlines",
+   "ok": true
+  },
+  {
+   "name": "The New Humanitarian headlines",
+   "ok": true
+  },
+  {
+   "name": "Carbon Brief headlines",
+   "ok": true
+  },
+  {
+   "name": "Inside Climate News headlines",
+   "ok": true
+  },
+  {
+   "name": "Just Security headlines",
+   "ok": true
+  },
+  {
+   "name": "Journal of Democracy headlines",
+   "ok": true
+  },
+  {
+   "name": "Access Now headlines",
+   "ok": true
+  },
+  {
+   "name": "Bulletin of the Atomic Scientists headlines",
+   "ok": false
+  },
+  {
+   "name": "CIDRAP headlines",
+   "ok": false
+  },
+  {
+   "name": "The Record headlines",
+   "ok": true
+  },
+  {
+   "name": "Krebs on Security headlines",
+   "ok": true
+  },
+  {
+   "name": "Foreign Affairs headlines",
+   "ok": true
+  },
+  {
+   "name": "GZERO Media headlines",
+   "ok": true
+  },
+  {
+   "name": "Peter Zeihan headlines",
+   "ok": true
+  },
+  {
+   "name": "Informed Comment headlines",
+   "ok": true
+  },
+  {
+   "name": "Forever Wars headlines",
+   "ok": true
+  },
+  {
+   "name": "Anne Applebaum, The Atlantic headlines",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "brief": {
+  "show": true,
+  "date_text": "Dec 27, 2026"
+ }
+}

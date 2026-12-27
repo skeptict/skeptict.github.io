@@ -1,66 +1,145 @@
 ---
 layout: default
 title: Hellscape Tracker
+description: Where the world's biggest risks stand, with sources, dates and which way each one is moving.
 ---
+{% assign fig = site.data.hellscape.figures %}
+{% assign live = site.data.hellscape.live %}
 
-<div class="hell-intro">
-  <h1>Hellscape Tracker</h1>
-  <p>A manually curated tracker of global systemic risk across five pillars. Not optimized for engagement &mdash; optimized for honesty.</p>
-  <p>Numbers are approximate. Trends reflect multi-year direction, not week-to-week noise.</p>
-  <p class="last-updated">Last updated &middot; {{ site.data.hellscape.last_updated }}</p>
+<div class="hell-top">
+  <div class="hell-intro">
+    <h1>Hellscape Tracker</h1>
+    <p>Where the world&rsquo;s biggest risks stand, and which way each one is moving. Not optimized for engagement &mdash; optimized for honesty.</p>
+    <p>Every figure has its date and its source. &ldquo;Worse&rdquo; and &ldquo;better&rdquo; come from comparing it with the reading before, not from a mood.</p>
+    <dl class="hell-tally">
+      <div class="is-worse"><dt>&#9650; worse</dt><dd>{{ live.totals.worse }}</dd></div>
+      <div class="is-better"><dt>&#9660; better</dt><dd>{{ live.totals.better }}</dd></div>
+      <div><dt>&rarr; little changed</dt><dd>{{ live.totals.flat }}</dd></div>
+      <div><dt>? can&rsquo;t compare</dt><dd>{{ live.totals.none }}</dd></div>
+    </dl>
+    <p class="last-updated" id="hell-checked" data-checked="{{ live.checked }}">Last checked &middot; {{ live.checked_text }}</p>
+  </div>
+
+  {% if live.brief.show %}
+  <aside class="hell-brief">
+    <h2>The short version</h2>
+    <ul>
+      {% for p in fig.brief.points %}
+      <li>{{ p.text | escape }} <a href="{{ p.url | escape }}" target="_blank" rel="noopener">{{ p.source | escape }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="hell-small">Written {{ live.brief.date_text }}</p>
+  </aside>
+  {% endif %}
 </div>
 
-{% for pillar in site.data.hellscape.pillars %}
-<section class="pillar">
+{% if live.changes.size > 0 %}
+<section class="hell-changes">
+  <h2>What changed lately</h2>
+  <ul>
+    {% for c in live.changes %}
+    <li><span class="when">{{ c.date_text }}</span> {{ c.label | escape }}: {{ c.was | escape }} &rarr; <strong>{{ c.now | escape }}</strong> ({{ c.as_of | escape }})</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% for pillar in fig.pillars %}
+{% assign lp = live.pillars[pillar.id] %}
+<section class="pillar" id="{{ pillar.id }}">
   <header class="pillar-header">
-    <h2>{{ pillar.name }}</h2>
-    {% if pillar.trend == "up" %}
-      <span class="trend trend-up">&#9650; worsening</span>
-    {% elsif pillar.trend == "down" %}
-      <span class="trend trend-down">&#9660; improving</span>
-    {% else %}
-      <span class="trend trend-stable">&rarr; holding</span>
-    {% endif %}
+    <h2>{{ pillar.name | escape }}</h2>
+    <span class="hell-small">
+      {% if lp.worse > 0 %}<span class="trend-up">&#9650; {{ lp.worse }} worse</span>{% endif %}
+      {% if lp.better > 0 %}<span class="trend-down">&#9660; {{ lp.better }} better</span>{% endif %}
+      {% if lp.flat > 0 %}<span>&rarr; {{ lp.flat }} little changed</span>{% endif %}
+      {% if lp.none > 0 %}<span>? {{ lp.none }} can&rsquo;t compare</span>{% endif %}
+    </span>
   </header>
 
   {% for metric in pillar.metrics %}
+  {% assign m = live.metrics[metric.id] %}
   <div class="metric">
-    <div class="metric-value">{{ metric.value }}</div>
-    <div>
-      <span class="metric-label">{{ metric.label }}</span>
-      <span class="metric-source">
-        {% if metric.source_url %}
-          <a href="{{ metric.source_url }}" target="_blank" rel="noopener">{{ metric.note }} &#x2197;</a>
-        {% else %}
-          {{ metric.note }}
-        {% endif %}
-      </span>
-      {% if metric.articles %}
-      <ul class="metric-articles">
-        {% for article in metric.articles %}
-        <li>
-          <a href="{{ article.url }}" target="_blank" rel="noopener">{{ article.title }}</a>
-          <span class="article-pub">&middot; {{ article.publication }}</span>
-        </li>
-        {% endfor %}
-      </ul>
+    <div class="metric-value">
+      {{ m.value | default: "n/a" | escape }}
+      <span class="metric-asof">{{ m.as_of | escape }}</span>
+    </div>
+    <div class="metric-body">
+      <h3>{{ metric.label | escape }}</h3>
+      {% if m.change != "" %}
+      <p class="metric-change">
+        {% case m.verdict %}
+        {% when "worse" %}<span class="trend-up">&#9650; Worse</span>
+        {% when "better" %}<span class="trend-down">&#9660; Better</span>
+        {% endcase %}
+        {{ m.change | escape }}
+      </p>
+      {% endif %}
+      <p>{{ metric.compare_note | escape }} {{ metric.note | escape }} {{ m.extra | escape }}</p>
+      <p class="metric-source">
+        <a href="{{ metric.source_url | escape }}" target="_blank" rel="noopener">{{ metric.source | escape }}</a>
+        <span class="{% if m.due %}is-due{% endif %}">{{ m.status | escape }}</span>
+      </p>
+    </div>
+    <div class="metric-spark">
+      {% if m.spark %}
+      <svg viewBox="0 0 132 34" role="img" aria-label="{{ m.spark.text | escape }}"><title>{{ m.spark.text | escape }}</title>
+        <rect width="132" height="34" fill="transparent"></rect>
+        <polyline points="{{ m.spark.points }}"></polyline><circle cx="{{ m.spark.x }}" cy="{{ m.spark.y }}" r="4"></circle></svg>
+      <span class="ends"><span>{{ m.spark.from | remove: "the year to " | escape }}</span><span>{{ m.spark.to | remove: "the year to " | escape }}</span></span>
       {% endif %}
     </div>
   </div>
   {% endfor %}
+
+  {% if lp.headlines.size > 0 or lp.analysis.size > 0 %}
+  <div class="hell-news">
+    {% if lp.headlines.size > 0 %}
+    <div>
+      <h3>In the news</h3>
+      <ul>{% for h in lp.headlines %}
+        <li><a href="{{ h.url | escape }}" target="_blank" rel="noopener">{{ h.title | escape }}</a>
+          <span class="hell-small">{{ h.publication | escape }} &middot; {{ h.date_text }}{% if h.subscription %} &middot; subscription{% endif %}</span></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+    {% if lp.analysis.size > 0 %}
+    <div>
+      <h3>Analysis and opinion</h3>
+      <ul>{% for h in lp.analysis %}
+        <li><a href="{{ h.url | escape }}" target="_blank" rel="noopener">{{ h.title | escape }}</a>
+          <span class="hell-small">{{ h.publication | escape }} &middot; {{ h.date_text }}{% if h.subscription %} &middot; subscription{% endif %}</span></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
 </section>
 {% endfor %}
 
-<div class="counter-hell">
-  <h2>{{ site.data.hellscape.counter_hell.label }}</h2>
+<section class="counter-hell">
+  <h2>Meanwhile, not everything is getting worse</h2>
   <ul>
-    {% for item in site.data.hellscape.counter_hell.items %}
-    <li>{{ item }}</li>
+    {% for g in fig.good %}
+    <li>{{ g.text | escape }} <a href="{{ g.url | escape }}" target="_blank" rel="noopener">{{ g.source | escape }}</a></li>
     {% endfor %}
   </ul>
-</div>
+</section>
 
-<p style="margin-top: 36px; font-family: var(--mono); font-size: 10px; color: var(--muted); letter-spacing: 0.10em; max-width: 640px;">
-  Data drawn from UCDP, UNHCR, FSIN, IRC, EM-DAT, Munich Re, Access Now, ACAPS, Powell &amp; Thyne, CyberPeace Institute, and the Bulletin of Atomic Scientists. All figures approximate. Updated manually &mdash; see
-  <a href="https://github.com/skeptict/skeptict.github.io" style="color: var(--brass);">the repository</a> for change history.
-</p>
+{% assign answered = live.sources | where: "ok", true %}
+<details class="hell-how">
+  <summary>How this page works</summary>
+  <p>Conflicts, conflict deaths, global temperature, coups and software flaws come from open data that a script reads every Monday and Thursday. It also picks the headlines, by topic, from a fixed list of news outlets and expert groups. The other figures come from yearly reports and are checked by hand. When a new report is due, the figure says so until someone looks.</p>
+  <p>A change of less than 2.5% counts as little changed. Older readings can shift when a source revises its records.</p>
+  <p>At the last check, {{ answered.size }} of {{ live.sources.size }} sources answered.{% if answered.size < live.sources.size %} Didn&rsquo;t answer: {% assign first = true %}{% for s in live.sources %}{% unless s.ok %}{% unless first %}, {% endunless %}{{ s.name | escape }}{% assign first = false %}{% endunless %}{% endfor %}. Their last good readings are still shown.{% endif %}</p>
+  <p>The figures, the feed list and every past version are in <a href="https://github.com/skeptict/skeptict.github.io" target="_blank" rel="noopener">the repository</a>.</p>
+</details>
+
+<script>
+  /* If the updates ever stop, say so, even though the page itself hasn't changed. */
+  (function () {
+    var el = document.getElementById('hell-checked');
+    var days = Math.floor((Date.now() - new Date(el.dataset.checked + 'T12:00:00Z')) / 864e5);
+    if (days > 10) { el.textContent += ' · ' + days + ' days ago, so the automatic updates may have stopped'; el.classList.add('is-due'); }
+  })();
+</script>

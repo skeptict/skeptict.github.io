@@ -2,12 +2,22 @@ name: Update Hellscape Data
 
 on:
   schedule:
-    - cron: '0 6 * * 1'  # Every Monday at 6am UTC
-  workflow_dispatch:       # Also triggerable manually from GitHub Actions UI
+    - cron: '0 10 * * 1,4'   # Mondays and Thursdays at 10:00 UTC
+  workflow_dispatch:         # Also by hand: Actions tab, "Run workflow"
+  push:                      # And right after the figures, feeds or script change
+    branches: [master]
+    paths:
+      - _data/hellscape/figures.json
+      - _data/hellscape/feeds.json
+      - .github/scripts/update_hellscape.py
+      - .github/workflows/update-hellscape.yml
+
+concurrency: hellscape
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
 
@@ -18,18 +28,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
-        run: pip install pyyaml requests
-
-      - name: Fetch fresh article links
+      - name: Read the sources
         run: python .github/scripts/update_hellscape.py
 
       - name: Commit and push if changed
         run: |
           git config user.name "hellscape-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add _data/hellscape.yml
-          git diff --staged --quiet || (
-            git commit -m "auto: refresh hellscape articles [$(date +%Y-%m-%d)]" &&
-            git push
-          )
+          git add _data/hellscape/live.json
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "auto: refresh hellscape data [$(date +%Y-%m-%d)]"
+          git pull --rebase
+          git push

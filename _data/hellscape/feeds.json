@@ -1,0 +1,38 @@
+{
+  "about": "News feeds for /hellscape/. Add a feed by copying a line. 'pillars' says which sections it can appear in. 'specialist' feeds are trusted to be on topic; general news feeds need a topic word in the headline itself. Feeds with \"kind\": \"analysis\" are shown apart from the news. Headlines only ever link to the feed's own 'site'. This file is public, so list only feeds you're happy to show. To pick feeds from a NetNewsWire export, run: python3 .github/scripts/update_hellscape.py --opml FILE",
+  "feeds": [
+    {"name": "New York Times", "site": "nytimes.com", "part": "world", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "pillars": ["conflict", "humanitarian", "governance"], "subscription": true},
+    {"name": "New York Times", "site": "nytimes.com", "part": "climate", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml", "pillars": ["climate"], "subscription": true},
+    {"name": "New York Times", "site": "nytimes.com", "part": "Asia Pacific", "url": "https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml", "pillars": ["conflict", "humanitarian", "governance"], "subscription": true},
+    {"name": "The Economist", "site": "economist.com", "url": "https://www.economist.com/international/rss.xml", "pillars": ["conflict", "humanitarian", "climate", "governance", "catastrophic"], "subscription": true},
+    {"name": "NPR", "site": "npr.org", "url": "https://feeds.npr.org/1004/rss.xml", "pillars": ["conflict", "humanitarian", "governance", "catastrophic"]},
+    {"name": "Al Jazeera", "site": "aljazeera.com", "url": "https://www.aljazeera.com/xml/rss/all.xml", "pillars": ["conflict", "humanitarian", "governance", "catastrophic"]},
+    {"name": "The Guardian", "site": "theguardian.com", "url": "https://www.theguardian.com/environment/climate-crisis/rss", "pillars": ["climate"], "specialist": true},
+    {"name": "Crisis Group", "site": "crisisgroup.org", "url": "https://www.crisisgroup.org/rss.xml", "pillars": ["conflict"], "specialist": true, "kind": "analysis"},
+    {"name": "War on the Rocks", "site": "warontherocks.com", "url": "https://warontherocks.com/feed/", "pillars": ["conflict", "catastrophic"], "specialist": true, "kind": "analysis"},
+    {"name": "The New Humanitarian", "site": "thenewhumanitarian.org", "url": "https://www.thenewhumanitarian.org/rss/all.xml", "pillars": ["humanitarian"], "specialist": true},
+    {"name": "Carbon Brief", "site": "carbonbrief.org", "url": "https://www.carbonbrief.org/feed/", "pillars": ["climate"], "specialist": true},
+    {"name": "Inside Climate News", "site": "insideclimatenews.org", "url": "https://insideclimatenews.org/feed/", "pillars": ["climate"], "specialist": true},
+    {"name": "Just Security", "site": "justsecurity.org", "url": "https://www.justsecurity.org/feed/", "pillars": ["governance"], "specialist": true, "kind": "analysis"},
+    {"name": "Journal of Democracy", "site": "journalofdemocracy.org", "url": "https://www.journalofdemocracy.org/feed/", "pillars": ["governance"], "specialist": true, "kind": "analysis"},
+    {"name": "Access Now", "site": "accessnow.org", "url": "https://www.accessnow.org/feed/", "pillars": ["governance"], "specialist": true},
+    {"name": "Bulletin of the Atomic Scientists", "site": "thebulletin.org", "url": "https://thebulletin.org/feed/", "pillars": ["catastrophic"], "specialist": true},
+    {"name": "CIDRAP", "site": "cidrap.umn.edu", "url": "https://www.cidrap.umn.edu/news/49/rss", "pillars": ["catastrophic"], "specialist": true},
+    {"name": "The Record", "site": "therecord.media", "url": "https://therecord.media/feed", "pillars": ["catastrophic"], "specialist": true},
+    {"name": "Krebs on Security", "site": "krebsonsecurity.com", "url": "https://krebsonsecurity.com/feed/", "pillars": ["catastrophic"], "specialist": true},
+    {"name": "Foreign Affairs", "site": "foreignaffairs.com", "url": "https://www.foreignaffairs.com/rss.xml", "pillars": ["conflict", "governance", "catastrophic"], "subscription": true, "kind": "analysis"},
+    {"name": "GZERO Media", "site": "gzeromedia.com", "url": "https://www.gzeromedia.com/feeds/feed.rss", "pillars": ["conflict", "governance", "catastrophic"], "kind": "analysis"},
+    {"name": "Peter Zeihan", "site": "zeihan.com", "url": "https://zeihan.com/feed/", "pillars": ["conflict", "humanitarian", "governance"], "kind": "analysis"},
+    {"name": "Informed Comment", "site": "juancole.com", "url": "https://www.juancole.com/feed", "pillars": ["conflict", "climate"], "kind": "analysis"},
+    {"name": "Forever Wars", "site": "forever-wars.com", "url": "https://www.forever-wars.com/rss/", "pillars": ["conflict", "governance"], "kind": "analysis"},
+    {"name": "Anne Applebaum, The Atlantic", "site": "theatlantic.com", "url": "https://www.theatlantic.com/feed/author/anne-applebaum/", "pillars": ["conflict", "governance"], "subscription": true, "kind": "analysis", "specialist": true}
+  ],
+  "topics": {
+    "conflict": ["wars?", "air ?strikes?", "air raids?", "missiles?", "drones?", "cease-?fires?", "truce", "offensive", "shelling", "bombard\\w*", "troops", "soldiers", "militias?", "militants?", "rebels?", "insurgen\\w*", "invasion", "invade\\w*", "siege", "massacre", "houthis?", "hezbollah", "boko haram", "rapid support forces", "fighting", "peace (talks|efforts|deal)", "(kills?|killed|killing)"],
+    "humanitarian": ["famine", "hunger", "starv\\w*", "malnutrition", "humanitarian", "refugees?", "displace\\w*", "asylum", "deport\\w*", "aid (cuts?|workers?|convoys?|agenc\\w*|funding|crisis)", "unhcr", "wfp", "cholera", "civilians"],
+    "climate": ["climate", "warming", "heat ?waves?", "hottest", "wildfires?", "floods?", "flooding", "hurricanes?", "typhoons?", "cyclones?", "droughts?", "emissions?", "fossil fuels?", "el ni(ñ|n)o", "sea levels?", "glaciers?", "earthquakes?", "deforestation", "forests?"],
+    "governance": ["coups?", "junta", "democra\\w*", "autocra\\w*", "authoritarian\\w*", "elections?", "martial law", "state of emergency", "internet shutdowns?", "censor\\w*", "press freedom", "crackdowns?", "dissidents?", "political prisoners?", "protest\\w*", "repression", "human rights", "surveillance", "rule of law"],
+    "catastrophic": ["nuclear", "warheads?", "doomsday", "arms control", "uranium", "icbms?", "dirty bomb", "pandemic", "ebola", "h5n1", "avian flu", "bird flu", "mpox", "bio-?terror\\w*", "bioweapons?", "cyber-?attacks?", "cyber ?war\\w*", "cyber emergenc\\w*", "ransomware", "critical infrastructure", "power grid", "superintelligence", "ai (safety|risks?|race)", "govern ai"]
+  },
+  "skip": ["cricket", "football", "soccer", "premier league", "nba", "olympics?", "world cup", "live(blog)?:", "photos?:", "in pictures", "editors['’] picks", "reading list", "been reading", "podcast", "quiz", "newsletters?", "inklings", "favou?rite", "oral statement", "conversations?", "debating", "\\b1[5-9]\\d\\d\\b", "sports?", "novel", "\\(review\\)"]
+}
