@@ -370,7 +370,7 @@ a:hover { color: var(--text); }
   padding-top: 22px;
   border-top: 1px solid var(--border-2);
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 28px;
 }
 .strip-col h4 {

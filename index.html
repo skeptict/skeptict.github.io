@@ -5,13 +5,13 @@ title: Home
 
 {% assign all = site.posts %}
 {% assign lead = all[0] %}
-{% assign rest = all | offset: 1 | slice: 0, 9 %}
+{% assign rest = all | slice: 1, 9 %}
 
 {% if lead %}
   {% assign lead_words = lead.content | strip_html | number_of_words %}
   {% assign lead_read = lead_words | divided_by: 220.0 | ceil %}
   {% if lead_read < 1 %}{% assign lead_read = 1 %}{% endif %}
-  {% assign lead_excerpt = lead.excerpt | strip_html | strip_newlines | truncate: 240 %}
+  {% assign lead_excerpt = lead.excerpt | strip_html | normalize_whitespace | truncate: 240 %}
   {% assign lead_index = all.size | prepend: '000' | slice: -3, 3 %}
   {% assign lead_cat = 'note' %}
   {% if lead.title contains 'DrawThingsStudio' or lead.title contains 'Draw Things' %}{% assign lead_cat = 'drawthingsstudio' %}{% endif %}
@@ -37,12 +37,11 @@ title: Home
       <aside class="lead-aside">
         <div>
           <div class="label">from the post</div>
-          <blockquote>{{ lead.content | strip_html | strip_newlines | truncate: 140 | replace: '"', '' }}</blockquote>
+          <blockquote>{{ lead.content | strip_html | normalize_whitespace | truncate: 140 | replace: '"', '' }}</blockquote>
         </div>
         <div class="stats">
           <div><span class="key">posts</span><span class="val">{{ site.posts.size }}</span></div>
           <div><span class="key">since</span><span class="val">oct '25</span></div>
-          <div><span class="key">cadence</span><span class="val">weekly</span></div>
         </div>
       </aside>
     </div>
@@ -56,7 +55,7 @@ title: Home
     {% assign p_words = post.content | strip_html | number_of_words %}
     {% assign p_read = p_words | divided_by: 220.0 | ceil %}
     {% if p_read < 1 %}{% assign p_read = 1 %}{% endif %}
-    {% assign p_excerpt = post.excerpt | strip_html | strip_newlines | truncate: 160 %}
+    {% assign p_excerpt = post.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
     {% assign is_dts = false %}
     {% if post.title contains 'DrawThingsStudio' or post.title contains 'Draw Things' %}{% assign is_dts = true %}{% endif %}
 
@@ -74,12 +73,7 @@ title: Home
   {% endfor %}
 </div>
 
-<section class="strip" id="now">
-  <div class="strip-col">
-    <h4>Now</h4>
-    <p>Polishing Story Studio's character-consistency pass and writing it up. The pipeline works; the explanation doesn't, <span class="accent">yet</span>.</p>
-    <p style="margin-top:10px; font-size: 11px; color: var(--muted); font-family: var(--mono); letter-spacing: 0.08em;">updated &middot; {{ site.time | date: "%b %d, %Y" | downcase }}</p>
-  </div>
+<section class="strip">
   <div class="strip-col">
     <h4>Daily reading</h4>
     <ul>
@@ -109,6 +103,5 @@ title: Home
       <li><a href="https://github.com/skeptict/DrawThingsStudio" target="_blank" rel="noopener">drawthingsstudio &mdash; macos</a></li>
       <li><a href="https://tanque.org/" target="_blank" rel="noopener">tanque.org &mdash; workshop</a></li>
     </ul>
-    <p style="margin-top: 12px;">Open source, slow, satisfying.</p>
   </div>
 </section>
