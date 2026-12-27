@@ -1,113 +1,55 @@
 ---
 layout: default
 ---
+{% assign words = content | strip_html | number_of_words %}
+{% assign read_min = words | divided_by: 220.0 | ceil %}
+{% if read_min < 1 %}{% assign read_min = 1 %}{% endif %}
 
-<article class="post-single">
-    <h2>{{ page.title }}</h2>
-    <p class="date">{{ page.date | date: "%B %d, %Y" }}</p>
-    <div class="post-content">
-        {{ content }}
-    </div>
-    <div class="post-navigation">
-        <a href="/">&larr; Back to Home</a>
-    </div>
+{% assign post_index = 0 %}
+{% for p in site.posts reversed %}
+  {% if p.url == page.url %}{% assign post_index = forloop.index %}{% break %}{% endif %}
+{% endfor %}
+{% assign idx_padded = post_index | prepend: '000' | slice: -3, 3 %}
+
+{% assign category = 'note' %}
+{% if page.title contains 'DrawThingsStudio' or page.title contains 'Draw Things' %}{% assign category = 'drawthingsstudio' %}{% endif %}
+
+<article class="article">
+
+  <div class="article-kicker">
+    {{ idx_padded }}
+    <span class="sep">&middot;</span>
+    {{ page.date | date: "%b %d, %Y" | downcase }}
+    <span class="sep">&middot;</span>
+    {{ category }}
+  </div>
+
+  <h1 class="article-headline">{{ page.title }}</h1>
+
+  <div class="article-byline">
+    <span><span class="accent">{{ read_min }} min</span> read</span>
+    <span>{{ words }} words</span>
+    <span class="accent">{{ page.url }}</span>
+  </div>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <nav class="article-nav">
+    {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}">&larr; <span>{{ page.previous.title | truncate: 40 }}</span></a>
+    {% else %}
+      <span></span>
+    {% endif %}
+
+    <a href="{{ '/' | relative_url }}" class="accent">index</a>
+
+    {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}"><span>{{ page.next.title | truncate: 40 }}</span> &rarr;</a>
+    {% else %}
+      <span></span>
+    {% endif %}
+  </nav>
+
 </article>
-
-<style>
-    .post-single {
-        max-width: 700px;
-        background: #e4e0dc;
-        padding: 2rem;
-        border-radius: 20px;
-        box-shadow: inset 4px 4px 8px rgba(190,185,180,0.5), inset -4px -4px 8px rgba(255,255,255,0.7);
-    }
-
-    .post-single h2 {
-        font-size: 1.75rem;
-        margin-bottom: 0.35rem;
-        color: #6b6560;
-    }
-
-    .post-content {
-        margin-top: 1rem;
-    }
-
-    .post-content h1,
-    .post-content h2,
-    .post-content h3 {
-        margin-top: 1.4rem;
-        margin-bottom: 0.7rem;
-        color: #6b6560;
-    }
-
-    .post-content h1 {
-        font-size: 1.4rem;
-    }
-
-    .post-content h2 {
-        font-size: 1.23rem;
-    }
-
-    .post-content h3 {
-        font-size: 1.05rem;
-    }
-
-    .post-content p {
-        margin-bottom: 0.7rem;
-        color: #7a756f;
-    }
-
-    .post-content ul,
-    .post-content ol {
-        margin-left: 2rem;
-        margin-bottom: 0.7rem;
-        color: #7a756f;
-    }
-
-    .post-content code {
-        background: #dbd7d3;
-        padding: 0.2rem 0.4rem;
-        border-radius: 6px;
-        font-family: 'Monaco', 'Courier New', monospace;
-        font-size: 0.9em;
-        color: #6b6560;
-        box-shadow: inset 2px 2px 4px rgba(190,185,180,0.4), inset -2px -2px 4px rgba(255,255,255,0.5);
-    }
-
-    .post-content pre {
-        background: #dbd7d3;
-        padding: 1rem;
-        border-radius: 12px;
-        overflow-x: auto;
-        margin-bottom: 0.7rem;
-        box-shadow: inset 3px 3px 6px rgba(190,185,180,0.5), inset -3px -3px 6px rgba(255,255,255,0.6);
-    }
-
-    .post-content pre code {
-        background: none;
-        padding: 0;
-        box-shadow: none;
-    }
-
-    .post-navigation {
-        margin-top: 2rem;
-        padding-top: 1.5rem;
-    }
-
-    .post-navigation a {
-        display: inline-block;
-        padding: 0.6rem 1.2rem;
-        background: #e4e0dc;
-        border-radius: 12px;
-        box-shadow: 4px 4px 8px rgba(190,185,180,0.5), -4px -4px 8px rgba(255,255,255,0.7);
-        color: #6b6560;
-        text-decoration: none;
-        font-weight: 500;
-        transition: all 0.2s ease;
-    }
-
-    .post-navigation a:hover {
-        box-shadow: inset 3px 3px 6px rgba(190,185,180,0.5), inset -3px -3px 6px rgba(255,255,255,0.7);
-        color: #8a7a70;
-    }
-</style>

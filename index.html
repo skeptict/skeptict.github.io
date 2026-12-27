@@ -3,42 +3,112 @@ layout: default
 title: Home
 ---
 
-<div class="main-content">
-    <div class="sidebar-column">
-        <div class="links">
-            <h2>Daily Reading</h2>
-            <ul>
-                <li><a href="https://www.economist.com" target="_blank">The Economist</a></li>
-                <li><a href="https://www.theatlantic.com" target="_blank">The Atlantic</a></li>
-                <li><a href="https://www.nytimes.com" target="_blank">The New York Times</a></li>
-                <li><a href="https://www.memeorandum.com" target="_blank">Memeorandum</a></li>
-                <li><a href="https://www.techmeme.com" target="_blank">Techmeme</a></li>
-                <li><a href="/hellscape/">Hellscape Tracker</a></li>
-            </ul>
+{% assign all = site.posts %}
+{% assign lead = all[0] %}
+{% assign rest = all | offset: 1 | slice: 0, 9 %}
+
+{% if lead %}
+  {% assign lead_words = lead.content | strip_html | number_of_words %}
+  {% assign lead_read = lead_words | divided_by: 220.0 | ceil %}
+  {% if lead_read < 1 %}{% assign lead_read = 1 %}{% endif %}
+  {% assign lead_excerpt = lead.excerpt | strip_html | strip_newlines | truncate: 240 %}
+  {% assign lead_index = all.size | prepend: '000' | slice: -3, 3 %}
+  {% assign lead_cat = 'note' %}
+  {% if lead.title contains 'DrawThingsStudio' or lead.title contains 'Draw Things' %}{% assign lead_cat = 'drawthingsstudio' %}{% endif %}
+
+  <article class="lead">
+    <div class="lead-inner">
+      <div>
+        <div class="kicker">
+          {{ lead_index }}
+          &middot;
+          {{ lead.date | date: "%b %d, %Y" | downcase }}
+          &middot;
+          {{ lead_cat }}
         </div>
-        <div class="other-links">
-            <h2>Draw Things &etc</h2>
-            <ul>
-                <li><a href="https://drawthings.ai/" target="_blank">Draw Things Official</a></li>
-                <li><a href="https://github.com/drawthingsai/draw-things-community" target="_blank">Draw Things GitHub</a></li>
-                <li><a href="https://github.com/drawthingsai/draw-things-community/wiki" target="_blank">Draw Things Wiki</a></li>
-                <li><a href="https://discord.gg/qJsk9pr9Wj" target="_blank">Draw Things Discord</a></li>
-                <li><a href="https://nitter.net/drawthingsapp" target="_blank">Draw Things Nitter</a></li>
-                <li><a href="https://www.youtube.com/@CutSceneArtist" target="_blank">CutScene Artist YouTube</a></li>
-                <li><a href="https://cutsceneartist.com/DrawThings/StoryflowEditor_online.html">StoryFlow online editor</a></li>
-                <li><a href="https://www.youtube.com/@Toolbuddy" target="_blank">Toolbuddy YouTube</a></li>
-                <li><a href="https://stability.ai/stable-image" target="_blank">Stable Diffusion</a></li>
-            </ul>
+        <h2><a href="{{ lead.url | relative_url }}">{{ lead.title }}</a></h2>
+        <p class="excerpt">{{ lead_excerpt }}</p>
+        <div class="byline">
+          <span><span class="accent">{{ lead_read }} min</span> read</span>
+          <span>{{ lead_words }} words</span>
+          <span class="accent">{{ lead.url }}</span>
         </div>
+      </div>
+      <aside class="lead-aside">
+        <div>
+          <div class="label">from the post</div>
+          <blockquote>{{ lead.content | strip_html | strip_newlines | truncate: 140 | replace: '"', '' }}</blockquote>
+        </div>
+        <div class="stats">
+          <div><span class="key">posts</span><span class="val">{{ site.posts.size }}</span></div>
+          <div><span class="key">since</span><span class="val">oct '25</span></div>
+          <div><span class="key">cadence</span><span class="val">weekly</span></div>
+        </div>
+      </aside>
     </div>
-    <div class="weblog">
-        <h2>Weblog</h2>
-        {% for post in site.posts limit:5 %}
-        <div class="post">
-            <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
-            <p class="date">{{ post.date | date: "%B %d, %Y" }}</p>
-            <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
-        </div>
-        {% endfor %}
-    </div>
+  </article>
+{% endif %}
+
+<div class="grid">
+  {% for post in rest %}
+    {% assign idx = all.size | minus: forloop.index %}
+    {% assign idx_padded = idx | prepend: '000' | slice: -3, 3 %}
+    {% assign p_words = post.content | strip_html | number_of_words %}
+    {% assign p_read = p_words | divided_by: 220.0 | ceil %}
+    {% if p_read < 1 %}{% assign p_read = 1 %}{% endif %}
+    {% assign p_excerpt = post.excerpt | strip_html | strip_newlines | truncate: 160 %}
+    {% assign is_dts = false %}
+    {% if post.title contains 'DrawThingsStudio' or post.title contains 'Draw Things' %}{% assign is_dts = true %}{% endif %}
+
+    <article class="post-card">
+      <div class="num">
+        {{ idx_padded }}<span class="date">{{ post.date | date: "%b %d, %Y" | downcase }}</span>
+      </div>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p class="excerpt">{{ p_excerpt }}</p>
+      <div class="foot">
+        {% if is_dts %}<span class="tag brass">drawthingsstudio</span>{% else %}<span class="tag">note</span>{% endif %}
+        <span style="margin-left:auto;">{{ p_read }} min</span>
+      </div>
+    </article>
+  {% endfor %}
 </div>
+
+<section class="strip" id="now">
+  <div class="strip-col">
+    <h4>Now</h4>
+    <p>Polishing Story Studio's character-consistency pass and writing it up. The pipeline works; the explanation doesn't, <span class="accent">yet</span>.</p>
+    <p style="margin-top:10px; font-size: 11px; color: var(--muted); font-family: var(--mono); letter-spacing: 0.08em;">updated &middot; {{ site.time | date: "%b %d, %Y" | downcase }}</p>
+  </div>
+  <div class="strip-col">
+    <h4>Daily reading</h4>
+    <ul>
+      <li><a href="https://www.economist.com" target="_blank" rel="noopener">economist</a></li>
+      <li><a href="https://www.theatlantic.com" target="_blank" rel="noopener">atlantic</a></li>
+      <li><a href="https://www.nytimes.com" target="_blank" rel="noopener">nyt</a></li>
+      <li><a href="https://www.memeorandum.com" target="_blank" rel="noopener">memeorandum</a></li>
+      <li><a href="https://www.techmeme.com" target="_blank" rel="noopener">techmeme</a></li>
+      <li><a href="{{ '/hellscape/' | relative_url }}">hellscape tracker</a></li>
+    </ul>
+  </div>
+  <div class="strip-col" id="drawthings">
+    <h4>Draw Things</h4>
+    <ul>
+      <li><a href="https://drawthings.ai/" target="_blank" rel="noopener">drawthings.ai</a></li>
+      <li><a href="https://github.com/drawthingsai/draw-things-community" target="_blank" rel="noopener">github</a></li>
+      <li><a href="https://github.com/drawthingsai/draw-things-community/wiki" target="_blank" rel="noopener">wiki</a></li>
+      <li><a href="https://discord.gg/qJsk9pr9Wj" target="_blank" rel="noopener">discord</a></li>
+      <li><a href="https://www.youtube.com/@CutSceneArtist" target="_blank" rel="noopener">cutsceneartist</a></li>
+      <li><a href="https://cutsceneartist.com/DrawThings/StoryflowEditor_online.html" target="_blank" rel="noopener">storyflow editor</a></li>
+      <li><a href="https://www.youtube.com/@Toolbuddy" target="_blank" rel="noopener">toolbuddy</a></li>
+    </ul>
+  </div>
+  <div class="strip-col" id="about">
+    <h4>Building</h4>
+    <ul>
+      <li><a href="https://github.com/skeptict/DrawThingsStudio" target="_blank" rel="noopener">drawthingsstudio &mdash; macos</a></li>
+      <li><a href="https://tanque.org/" target="_blank" rel="noopener">tanque.org &mdash; workshop</a></li>
+    </ul>
+    <p style="margin-top: 12px;">Open source, slow, satisfying.</p>
+  </div>
+</section>

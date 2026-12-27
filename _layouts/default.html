@@ -1,19 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} - {{ site.title }}</title>
-    <link rel="stylesheet" href="/css/themes/01-clean-minimal.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/css/tanque.css' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
 </head>
 <body>
-    <div class="container">
-        <h1><a href="/">{{ site.title }}</a></h1>
-        {{ content }}
-        <div class="footer">
-            <p>Built with ❤️ on GitHub Pages</p>
-        </div>
+
+  <header class="masthead">
+    <a href="{{ '/' | relative_url }}" class="logo">{{ site.title }}<span class="dot">.</span></a>
+    <div class="tagline">tools, drafts &amp; daily reads &middot; <span class="accent">since oct 2025</span></div>
+    <div class="meta">
+      vol. 01 / no. {{ site.posts.size | prepend: '00' | slice: -2, 2 }}<br>
+      {{ site.time | date: "%b %d, %Y" | downcase }}
     </div>
+  </header>
+
+  <nav class="modes">
+    {% assign url = page.url %}
+    <a class="mode {% if url == '/' %}active{% endif %}" href="{{ '/' | relative_url }}">weblog<span class="pill">{{ site.posts.size }}</span></a>
+    {% assign dts_posts = site.posts | where_exp: "p", "p.title contains 'DrawThingsStudio'" %}
+    <a class="mode" href="{{ '/' | relative_url }}#drawthings">drawthingsstudio<span class="pill">{{ dts_posts.size }}</span></a>
+    <a class="mode {% if url contains '/hellscape' %}active{% endif %}" href="{{ '/hellscape/' | relative_url }}">hellscape</a>
+    <a class="mode" href="{{ '/' | relative_url }}#about">about</a>
+    <a class="mode" href="{{ '/' | relative_url }}#now">now</a>
+    <span class="spacer"></span>
+    <span class="right">
+      <span class="search">search<span class="key">/</span></span>
+    </span>
+  </nav>
+
+  <main class="page">
+    {{ content }}
+  </main>
+
+  <footer class="foot">
+    <span>{{ site.url | replace: 'https://', '' | replace: 'http://', '' | default: 'skeptict.github.io' }} &middot; <a href="https://github.com/skeptict" class="accent">@skeptict</a></span>
+    <span>built with jekyll on github pages</span>
+    <span><span class="accent">{{ site.time | date: "%b %Y" | downcase }}</span></span>
+  </footer>
 
 </body>
 </html>
