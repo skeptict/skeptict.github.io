@@ -1,7 +1,7 @@
 {
  "about": "Written by .github/scripts/update_hellscape.py. Don't edit by hand.",
- "checked": "2026-12-27",
- "checked_text": "Dec 27, 2026",
+ "checked": "2026-12-28",
+ "checked_text": "Dec 28, 2026",
  "totals": {
   "worse": 8,
   "better": 2,
@@ -16,7 +16,7 @@
    "change": "Up from 59 in 2024",
    "verdict": "worse",
    "extra": "",
-   "status": "Updates itself, last read Dec 27, 2026",
+   "status": "Updates itself, last read Dec 28, 2026",
    "due": false,
    "auto": true,
    "spark": {
@@ -34,7 +34,7 @@
    "change": "Up from 187,000 in 2024",
    "verdict": "worse",
    "extra": "Preliminary count for November 2026: 10,500 deaths.",
-   "status": "Updates itself, last read Dec 27, 2026",
+   "status": "Updates itself, last read Dec 28, 2026",
    "due": false,
    "auto": true,
    "spark": {
@@ -91,12 +91,12 @@
    "spark": null
   },
   "temperature": {
-   "value": "+1.58°C",
-   "as_of": "to Dec 25, 2026",
+   "value": "+1.59°C",
+   "as_of": "to Dec 26, 2026",
    "change": "Up from +1.48°C in the 12 months before",
    "verdict": "worse",
-   "extra": "The last 30 days ran 0.97°C above the 1991–2020 average for the season.",
-   "status": "Updates itself, last read Dec 27, 2026",
+   "extra": "The last 30 days ran 0.96°C above the 1991–2020 average for the season.",
+   "status": "Updates itself, last read Dec 28, 2026",
    "due": false,
    "auto": true,
    "spark": {
@@ -209,7 +209,7 @@
    "change": "Up from 245 in the 12 months before",
    "verdict": "worse",
    "extra": "",
-   "status": "Updates itself, last read Dec 27, 2026",
+   "status": "Updates itself, last read Dec 28, 2026",
    "due": false,
    "auto": true,
    "spark": {
@@ -231,19 +231,19 @@
    "count": 3,
    "headlines": [
     {
-     "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in",
+     "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+     "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
      "publication": "Al Jazeera",
-     "date": "2026-12-27",
-     "date_text": "Dec 27",
+     "date": "2026-12-28",
+     "date_text": "Dec 28",
      "subscription": false
     },
     {
-     "title": "Boko Haram attack kills dozens of Chadian soldiers",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
      "publication": "NPR",
-     "date": "2026-12-26",
-     "date_text": "Dec 26",
+     "date": "2026-12-28",
+     "date_text": "Dec 28",
      "subscription": false
     },
     {
@@ -290,28 +290,12 @@
    "count": 3,
    "headlines": [
     {
-     "title": "Gaza’s displaced children share their wishes for 2027",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027",
+     "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+     "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs",
      "publication": "Al Jazeera",
-     "date": "2026-12-27",
-     "date_text": "Dec 27",
+     "date": "2026-12-28",
+     "date_text": "Dec 28",
      "subscription": false
-    },
-    {
-     "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-     "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-     "publication": "New York Times",
-     "date": "2026-12-26",
-     "date_text": "Dec 26",
-     "subscription": true
-    },
-    {
-     "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-     "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-     "publication": "New York Times",
-     "date": "2026-12-25",
-     "date_text": "Dec 25",
-     "subscription": true
     },
     {
      "title": "In Honduras, Trump’s deportation policies leave dozens dead",
@@ -319,6 +303,14 @@
      "publication": "The New Humanitarian",
      "date": "2026-12-21",
      "date_text": "Dec 21",
+     "subscription": false
+    },
+    {
+     "title": "South Sudan famine warnings, Hezbollah weapons showdown, and two years after Assad: The Cheat Sheet",
+     "url": "https://www.thenewhumanitarian.org/news/2026/12/11/south-sudan-famine-hezbollah-cheat-sheet",
+     "publication": "The New Humanitarian",
+     "date": "2026-12-11",
+     "date_text": "Dec 11",
      "subscription": false
     }
    ],
@@ -341,20 +333,20 @@
    "count": 3,
    "headlines": [
     {
+     "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+     "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+     "publication": "Inside Climate News",
+     "date": "2026-12-27",
+     "date_text": "Dec 27",
+     "subscription": false
+    },
+    {
      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
      "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
      "publication": "New York Times",
      "date": "2026-12-25",
      "date_text": "Dec 25",
      "subscription": true
-    },
-    {
-     "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
-     "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
-     "publication": "Inside Climate News",
-     "date": "2026-12-23",
-     "date_text": "Dec 23",
-     "subscription": false
     },
     {
      "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
@@ -392,27 +384,27 @@
    "count": 3,
    "headlines": [
     {
-     "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans",
-     "publication": "Al Jazeera",
-     "date": "2026-12-27",
-     "date_text": "Dec 27",
-     "subscription": false
-    },
-    {
-     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-     "publication": "NPR",
-     "date": "2026-12-27",
-     "date_text": "Dec 27",
-     "subscription": false
-    },
-    {
-     "title": "What to Know About the Anti-Government Protests in Israel",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+     "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
      "publication": "New York Times",
-     "date": "2026-12-26",
-     "date_text": "Dec 26",
+     "date": "2026-12-28",
+     "date_text": "Dec 28",
+     "subscription": true
+    },
+    {
+     "title": "Indian students detained during protest against US strike on Cuba",
+     "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba",
+     "publication": "Al Jazeera",
+     "date": "2026-12-28",
+     "date_text": "Dec 28",
+     "subscription": false
+    },
+    {
+     "title": "Gulf allies are angry with Donald Trump and Democrats alike",
+     "url": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
+     "publication": "The Economist",
+     "date": "2026-12-08",
+     "date_text": "Dec 8",
      "subscription": true
     },
     {
@@ -426,11 +418,11 @@
    ],
    "analysis": [
     {
-     "title": "The fatal flaw of authoritarian governments",
-     "url": "https://www.gzeromedia.com/video/gzero-world-clips/the-fatal-flaw-of-authoritarian-governments-or-gzero-world",
-     "publication": "GZERO Media",
-     "date": "2026-12-21",
-     "date_text": "Dec 21",
+     "title": "Lessons in Democratic Renewal",
+     "url": "https://www.journalofdemocracy.org/online-exclusive/lessons-in-democratic-renewal/",
+     "publication": "Journal of Democracy",
+     "date": "2026-12-07",
+     "date_text": "Dec 7",
      "subscription": false
     },
     {
@@ -451,27 +443,19 @@
    "count": 4,
    "headlines": [
     {
-     "title": "Ebola cases soar to 14,000 in DR Congo",
-     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
-     "publication": "Al Jazeera",
-     "date": "2026-12-27",
-     "date_text": "Dec 27",
+     "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+     "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+     "publication": "The Record",
+     "date": "2026-12-28",
+     "date_text": "Dec 28",
      "subscription": false
     },
     {
-     "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "title": "Cyberattack disrupts access to hundreds of scientific journals",
+     "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
      "publication": "The Record",
-     "date": "2026-12-23",
-     "date_text": "Dec 23",
-     "subscription": false
-    },
-    {
-     "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-     "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-     "publication": "The Record",
-     "date": "2026-12-23",
-     "date_text": "Dec 23",
+     "date": "2026-12-28",
+     "date_text": "Dec 28",
      "subscription": false
     },
     {
@@ -480,6 +464,14 @@
      "publication": "Krebs on Security",
      "date": "2026-12-16",
      "date_text": "Dec 16",
+     "subscription": false
+    },
+    {
+     "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+     "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+     "publication": "Krebs on Security",
+     "date": "2026-11-21",
+     "date_text": "Nov 21",
      "subscription": false
     }
    ],
@@ -579,7 +571,7 @@
      65
     ]
    ],
-   "read": "2026-12-27"
+   "read": "2026-12-28"
   },
   "owid_deaths": {
    "value": "244,600",
@@ -656,15 +648,15 @@
      244579
     ]
    ],
-   "read": "2026-12-27"
+   "read": "2026-12-28"
   },
   "climate_pulse": {
-   "value": "+1.58°C",
-   "num": 1.584,
-   "as_of": "to Dec 25, 2026",
+   "value": "+1.59°C",
+   "num": 1.586,
+   "as_of": "to Dec 26, 2026",
    "previous": {
     "as_of": "the 12 months before",
-    "num": 1.478,
+    "num": 1.476,
     "value": "+1.48°C"
    },
    "history": [
@@ -765,8 +757,8 @@
      2.04
     ]
    ],
-   "extra": "The last 30 days ran 0.97°C above the 1991–2020 average for the season.",
-   "read": "2026-12-27"
+   "extra": "The last 30 days ran 0.96°C above the 1991–2020 average for the season.",
+   "read": "2026-12-28"
   },
   "coups": {
    "value": "1",
@@ -893,7 +885,7 @@
      384
     ]
    ],
-   "read": "2026-12-27"
+   "read": "2026-12-28"
   }
  },
  "ucdp_months": {
