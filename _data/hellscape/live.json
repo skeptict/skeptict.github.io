@@ -1,7 +1,7 @@
 {
  "about": "Written by .github/scripts/update_hellscape.py. Don't edit by hand.",
- "checked": "2026-12-28",
- "checked_text": "Dec 28, 2026",
+ "checked": "2026-12-31",
+ "checked_text": "Dec 31, 2026",
  "totals": {
   "worse": 8,
   "better": 2,
@@ -16,7 +16,7 @@
    "change": "Up from 59 in 2024",
    "verdict": "worse",
    "extra": "",
-   "status": "Updates itself, last read Dec 28, 2026",
+   "status": "Updates itself, last read Dec 31, 2026",
    "due": false,
    "auto": true,
    "spark": {
@@ -34,7 +34,7 @@
    "change": "Up from 187,000 in 2024",
    "verdict": "worse",
    "extra": "Preliminary count for November 2026: 10,500 deaths.",
-   "status": "Updates itself, last read Dec 28, 2026",
+   "status": "Updates itself, last read Dec 31, 2026",
    "due": false,
    "auto": true,
    "spark": {
@@ -92,20 +92,20 @@
   },
   "temperature": {
    "value": "+1.59°C",
-   "as_of": "to Dec 26, 2026",
-   "change": "Up from +1.48°C in the 12 months before",
+   "as_of": "to Dec 29, 2026",
+   "change": "Up from +1.47°C in the 12 months before",
    "verdict": "worse",
-   "extra": "The last 30 days ran 0.96°C above the 1991–2020 average for the season.",
-   "status": "Updates itself, last read Dec 28, 2026",
+   "extra": "The last 30 days ran 0.94°C above the 1991–2020 average for the season.",
+   "status": "Updates itself, last read Dec 31, 2026",
    "due": false,
    "auto": true,
    "spark": {
-    "points": "4.0,18.6 9.4,17.5 14.8,23.4 20.2,22.7 25.6,24.5 31.0,27.1 36.3,28.9 41.7,30.0 47.1,28.5 52.5,22.3 57.9,20.8 63.3,22.7 68.7,28.5 74.1,27.8 79.5,26.7 84.9,27.1 90.3,27.4 95.7,26.3 101.0,26.0 106.4,21.9 111.8,15.4 117.2,16.5 122.6,13.5 128.0,4.0",
+    "points": "4.0,17.5 9.4,23.4 14.8,22.7 20.2,24.5 25.6,27.1 31.0,28.9 36.3,30.0 41.7,28.5 47.1,22.3 52.5,20.8 57.9,22.7 63.3,28.5 68.7,27.8 74.1,26.7 79.5,27.1 84.9,27.4 90.3,26.3 95.7,26.0 101.0,21.9 106.4,15.4 111.8,16.5 117.2,13.5 122.6,4.0 128.0,12.8",
     "x": 128.0,
-    "y": 4.0,
-    "from": "Dec 2024",
-    "to": "Nov 2026",
-    "text": "From 1.64 (Dec 2024) to 2.04 (Nov 2026). Highest: 2.04 (Nov 2026)."
+    "y": 12.8,
+    "from": "Jan 2025",
+    "to": "Dec 2026",
+    "text": "From 1.67 (Jan 2025) to 1.8 (Dec 2026). Highest: 2.04 (Nov 2026)."
    }
   },
   "disasters": {
@@ -204,21 +204,21 @@
    "spark": null
   },
   "kev": {
-   "value": "384",
-   "as_of": "to Dec 23, 2026",
+   "value": "398",
+   "as_of": "to Dec 30, 2026",
    "change": "Up from 245 in the 12 months before",
    "verdict": "worse",
    "extra": "",
-   "status": "Updates itself, last read Dec 28, 2026",
+   "status": "Updates itself, last read Dec 31, 2026",
    "due": false,
    "auto": true,
    "spark": {
-    "points": "4.0,29.8 13.5,27.8 23.1,26.6 32.6,30.0 42.2,29.4 51.7,28.3 61.2,24.4 70.8,20.7 80.3,22.3 89.8,21.0 99.4,21.1 108.9,19.1 118.5,13.5 128.0,4.0",
+    "points": "4.0,28.6 12.9,28.8 21.7,27.2 30.6,27.2 39.4,30.0 48.3,28.6 57.1,27.8 66.0,23.8 74.9,20.8 83.7,21.8 92.6,21.0 101.4,21.2 110.3,19.6 119.1,14.0 128.0,4.0",
     "x": 128.0,
     "y": 4.0,
-    "from": "the year to Sep 2023",
+    "from": "the year to Jul 2023",
     "to": "the year to Dec 2026",
-    "text": "From 173 (the year to Sep 2023) to 384 (the year to Dec 2026). Highest: 384 (the year to Dec 2026)."
+    "text": "From 177 (the year to Jul 2023) to 398 (the year to Dec 2026). Highest: 398 (the year to Dec 2026)."
    }
   }
  },
@@ -231,27 +231,27 @@
    "count": 3,
    "headlines": [
     {
-     "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-     "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+     "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+     "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
      "publication": "Al Jazeera",
-     "date": "2026-12-28",
-     "date_text": "Dec 28",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
      "subscription": false
     },
     {
-     "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
      "publication": "NPR",
-     "date": "2026-12-28",
-     "date_text": "Dec 28",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
      "subscription": false
     },
     {
-     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+     "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+     "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
      "publication": "New York Times",
-     "date": "2026-12-26",
-     "date_text": "Dec 26",
+     "date": "2026-12-29",
+     "date_text": "Dec 29",
      "subscription": true
     },
     {
@@ -265,11 +265,11 @@
    ],
    "analysis": [
     {
-     "title": "Houthis’ Missile Kills 2 in Riyadh, as their Troops advance on Taiz: Saudi Setbacks",
-     "url": "https://www.juancole.com/2026/12/houthis-missile-setbacks.html",
-     "publication": "Informed Comment",
-     "date": "2026-12-27",
-     "date_text": "Dec 27",
+     "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
+     "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
+     "publication": "War on the Rocks",
+     "date": "2026-12-24",
+     "date_text": "Dec 24",
      "subscription": false
     },
     {
@@ -290,11 +290,11 @@
    "count": 3,
    "headlines": [
     {
-     "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-     "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs",
+     "title": "Palestinian-American detained by Israel on hunger strike, says family",
+     "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family",
      "publication": "Al Jazeera",
-     "date": "2026-12-28",
-     "date_text": "Dec 28",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
      "subscription": false
     },
     {
@@ -333,20 +333,20 @@
    "count": 3,
    "headlines": [
     {
-     "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
-     "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
-     "publication": "Inside Climate News",
-     "date": "2026-12-27",
-     "date_text": "Dec 27",
-     "subscription": false
+     "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+     "publication": "New York Times",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
+     "subscription": true
     },
     {
-     "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-     "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-     "publication": "New York Times",
-     "date": "2026-12-25",
-     "date_text": "Dec 25",
-     "subscription": true
+     "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
+     "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
+     "publication": "Inside Climate News",
+     "date": "2026-12-29",
+     "date_text": "Dec 29",
+     "subscription": false
     },
     {
      "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
@@ -367,11 +367,11 @@
    ],
    "analysis": [
     {
-     "title": "Franken-Climate: Mild Holiday Season on Track to Cap Hottest Year in U.S. in 132 Years of Records",
-     "url": "https://www.juancole.com/2026/12/franken-climate-holiday.html",
+     "title": "Six Steps toward Health and Climate Resilience that would save Millions of Lives and $4 Trillion",
+     "url": "https://www.juancole.com/2026/12/resilience-millions-trillion.html",
      "publication": "Informed Comment",
-     "date": "2026-12-26",
-     "date_text": "Dec 26",
+     "date": "2026-12-29",
+     "date_text": "Dec 29",
      "subscription": false
     }
    ]
@@ -384,28 +384,28 @@
    "count": 3,
    "headlines": [
     {
-     "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-     "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-     "publication": "New York Times",
-     "date": "2026-12-28",
-     "date_text": "Dec 28",
-     "subscription": true
-    },
-    {
-     "title": "Indian students detained during protest against US strike on Cuba",
-     "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba",
+     "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam",
      "publication": "Al Jazeera",
-     "date": "2026-12-28",
-     "date_text": "Dec 28",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
      "subscription": false
     },
     {
-     "title": "Gulf allies are angry with Donald Trump and Democrats alike",
-     "url": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
-     "publication": "The Economist",
-     "date": "2026-12-08",
-     "date_text": "Dec 8",
-     "subscription": true
+     "title": "2026 in review: Wars, elections and the year’s biggest stories",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories",
+     "publication": "Al Jazeera",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
+     "subscription": false
+    },
+    {
+     "title": "Over 450 civil society organisations urge UN Secretary-General candidates to strengthen support for human rights",
+     "url": "https://www.accessnow.org/press-release/civil-society-organisations-urge-un-secretary-general-candidates-to-strengthen-support-for-human-rights/",
+     "publication": "Access Now",
+     "date": "2026-12-02",
+     "date_text": "Dec 2",
+     "subscription": false
     },
     {
      "title": "Through the Windows darkly: new malware targets families and colleagues of Azerbaijani political prisoners",
@@ -418,11 +418,11 @@
    ],
    "analysis": [
     {
-     "title": "Lessons in Democratic Renewal",
-     "url": "https://www.journalofdemocracy.org/online-exclusive/lessons-in-democratic-renewal/",
+     "title": "The Top 10 Online Essays of 2026",
+     "url": "https://www.journalofdemocracy.org/uncategorized/the-top-10-online-essays-of-2026/",
      "publication": "Journal of Democracy",
-     "date": "2026-12-07",
-     "date_text": "Dec 7",
+     "date": "2026-12-29",
+     "date_text": "Dec 29",
      "subscription": false
     },
     {
@@ -443,19 +443,19 @@
    "count": 4,
    "headlines": [
     {
-     "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-     "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+     "title": "European banks shut off online services as cyberattacks surge",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
      "publication": "The Record",
-     "date": "2026-12-28",
-     "date_text": "Dec 28",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
      "subscription": false
     },
     {
-     "title": "Cyberattack disrupts access to hundreds of scientific journals",
-     "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+     "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+     "url": "https://therecord.media/france-cyberattacks-website-offline",
      "publication": "The Record",
-     "date": "2026-12-28",
-     "date_text": "Dec 28",
+     "date": "2026-12-31",
+     "date_text": "Dec 31",
      "subscription": false
     },
     {
@@ -477,20 +477,20 @@
    ],
    "analysis": [
     {
+     "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+     "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+     "publication": "War on the Rocks",
+     "date": "2026-12-29",
+     "date_text": "Dec 29",
+     "subscription": false
+    },
+    {
      "title": "Only AI Can Govern AI",
      "url": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
      "publication": "Foreign Affairs",
      "date": "2026-12-16",
      "date_text": "Dec 16",
      "subscription": true
-    },
-    {
-     "title": "Why the Next Bioterrorists May Not Make the Same Mistakes as Aum Shinrikyo",
-     "url": "https://warontherocks.com/why-the-next-bioterrorists-may-not-make-the-same-mistakes-as-aum-shinrikyo/",
-     "publication": "War on the Rocks",
-     "date": "2026-11-20",
-     "date_text": "Nov 20",
-     "subscription": false
     }
    ]
   }
@@ -571,7 +571,7 @@
      65
     ]
    ],
-   "read": "2026-12-28"
+   "read": "2026-12-31"
   },
   "owid_deaths": {
    "value": "244,600",
@@ -648,22 +648,18 @@
      244579
     ]
    ],
-   "read": "2026-12-28"
+   "read": "2026-12-31"
   },
   "climate_pulse": {
    "value": "+1.59°C",
-   "num": 1.586,
-   "as_of": "to Dec 26, 2026",
+   "num": 1.59,
+   "as_of": "to Dec 29, 2026",
    "previous": {
     "as_of": "the 12 months before",
-    "num": 1.476,
-    "value": "+1.48°C"
+    "num": 1.474,
+    "value": "+1.47°C"
    },
    "history": [
-    [
-     "Dec 2024",
-     1.64
-    ],
     [
      "Jan 2025",
      1.67
@@ -755,10 +751,14 @@
     [
      "Nov 2026",
      2.04
+    ],
+    [
+     "Dec 2026",
+     1.8
     ]
    ],
-   "extra": "The last 30 days ran 0.96°C above the 1991–2020 average for the season.",
-   "read": "2026-12-28"
+   "extra": "The last 30 days ran 0.94°C above the 1991–2020 average for the season.",
+   "read": "2026-12-31"
   },
   "coups": {
    "value": "1",
@@ -819,9 +819,9 @@
    "read": "2026-12-27"
   },
   "kev": {
-   "value": "384",
-   "num": 384,
-   "as_of": "to Dec 23, 2026",
+   "value": "398",
+   "num": 398,
+   "as_of": "to Dec 30, 2026",
    "previous": {
     "as_of": "the 12 months before",
     "num": 245,
@@ -829,63 +829,67 @@
    },
    "history": [
     [
-     "the year to Sep 2023",
-     173
+     "the year to Jul 2023",
+     177
     ],
     [
-     "the year to Dec 2023",
+     "the year to Oct 2023",
+     175
+    ],
+    [
+     "the year to Jan 2024",
      189
     ],
     [
-     "the year to Mar 2024",
-     199
+     "the year to Apr 2024",
+     189
     ],
     [
-     "the year to Jun 2024",
-     171
+     "the year to Jul 2024",
+     164
     ],
     [
-     "the year to Sep 2024",
-     176
+     "the year to Oct 2024",
+     177
     ],
     [
-     "the year to Dec 2024",
-     185
+     "the year to Jan 2025",
+     184
     ],
     [
-     "the year to Mar 2025",
-     217
+     "the year to Apr 2025",
+     220
     ],
     [
-     "the year to Jun 2025",
+     "the year to Jul 2025",
      247
     ],
     [
-     "the year to Sep 2025",
-     234
+     "the year to Oct 2025",
+     238
     ],
     [
      "the year to Dec 2025",
      245
     ],
     [
-     "the year to Mar 2026",
-     244
+     "the year to Apr 2026",
+     243
     ],
     [
-     "the year to Jun 2026",
-     260
+     "the year to Jul 2026",
+     258
     ],
     [
      "the year to Sep 2026",
-     306
+     308
     ],
     [
      "the year to Dec 2026",
-     384
+     398
     ]
    ],
-   "read": "2026-12-28"
+   "read": "2026-12-31"
   }
  },
  "ucdp_months": {
