@@ -129,7 +129,7 @@ description: Where the world's biggest risks stand, with sources, dates and whic
 {% assign answered = live.sources | where: "ok", true %}
 <details class="hell-how">
   <summary>How this page works</summary>
-  <p>Conflicts, conflict deaths, global temperature, coups and software flaws come from open data that a script reads every Monday and Thursday. It also picks the headlines, by topic, from a fixed list of news outlets and expert groups. The other figures come from yearly reports and are checked by hand. When a new report is due, the figure says so until someone looks.</p>
+  <p>Conflicts, conflict deaths, global temperature, coups and software flaws come from open data that a script reads every Monday and Thursday. It also picks the headlines, by topic, from a fixed list of news outlets and expert groups. The other figures come from published reports, most of them yearly, and are checked by hand. When a new report is due, the figure says so until someone looks.</p>
   <p>A change of less than 2.5% counts as little changed. Older readings can shift when a source revises its records.</p>
   <p>At the last check, {{ answered.size }} of {{ live.sources.size }} sources answered.{% if answered.size < live.sources.size %} Didn&rsquo;t answer: {% assign first = true %}{% for s in live.sources %}{% unless s.ok %}{% unless first %}, {% endunless %}{{ s.name | escape }}{% assign first = false %}{% endunless %}{% endfor %}. Their last good readings are still shown.{% endif %}</p>
   <p>The figures, the feed list and every past version are in <a href="https://github.com/skeptict/skeptict.github.io" target="_blank" rel="noopener">the repository</a>.</p>

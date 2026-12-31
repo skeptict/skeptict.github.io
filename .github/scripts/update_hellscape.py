@@ -160,12 +160,11 @@ def read_climate_pulse():
     before = mean(last - timedelta(365), min(365, len(days) - 365)) + PREINDUSTRIAL_OFFSET
     need(0.5 < now < 4, "value out of range")
 
-    months = {}
-    for d, v in days.items():
-        if (last - d).days <= 760:
-            months.setdefault((d.year, d.month), []).append(v)
-    history = [["{} {}".format(date(y, m, 1).strftime("%b"), y), round(sum(v) / len(v) + PREINDUSTRIAL_OFFSET, 2)]
-               for (y, m), v in sorted(months.items()) if len(v) >= 28][-24:]
+    # The small line shows the same 12-month average as the headline figure, at each month's end.
+    # (Single months would need their own pre-industrial baselines, not the yearly one used here.)
+    ends = [d for d in days if (d + timedelta(1)).day == 1 and d < last and (last - d).days <= 730]
+    history = [["the year to {} {}".format(d.strftime("%b"), d.year), round(mean(d, 365) + PREINDUSTRIAL_OFFSET, 2)]
+               for d in sorted(ends) + [last]]
     recent = mean(last, 30)
     return {
         "value": "+{:.2f}°C".format(now), "num": round(now, 3), "as_of": "to " + nice_date(last),

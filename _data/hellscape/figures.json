@@ -1,14 +1,14 @@
 {
   "about": "The figures on /hellscape/. Edited by a person (or an AI pass) when a new report comes out. Figures with an 'auto' line are replaced by the update script whenever their source has a newer reading. All other files in this folder: feeds.json is the list of news feeds, live.json is written by the script, so don't edit that one.",
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-31",
   "brief": {
     "date": "2026-12-27",
     "points": [
       { "text": "November was the first month on record more than 2°C warmer than its pre-industrial average. 2026 as a whole is virtually certain to finish above 1.5°C.", "source": "Copernicus", "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels" },
-      { "text": "Ebola in DR Congo has passed 13,700 confirmed cases and 6,900 deaths. Only the West African epidemic of 2013–16 was larger.", "source": "ECDC", "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23" },
+      { "text": "Ebola in DR Congo has passed 14,100 confirmed cases and 7,100 deaths. Only the West African epidemic of 2013–16 was larger.", "source": "CDC", "url": "https://www.cdc.gov/ebola/situation-summary/" },
       { "text": "Countries fought each other directly in eight conflicts in 2025, up from two in 2023 and the most since counting began in 1946.", "source": "Uppsala University", "url": "https://www.uu.se/en/news/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states" },
       { "text": "Sudan heads the International Rescue Committee’s list of crises most likely to worsen, for the fourth year running.", "source": "IRC", "url": "https://www.rescue.org/press-release/irc-emergency-watchlist-2027-sudan-tops-list-forever-wars" },
-      { "text": "One big number did fall. Forced displacement dropped in 2025 for the first time in a decade, mostly because millions of people went home.", "source": "Al Jazeera on UNHCR", "url": "https://www.aljazeera.com/news/2026/6/11/one-in-70-people-worldwide-is-forcibly-displaced-unhcr" }
+      { "text": "One big number did fall. Forced displacement dropped in 2025 for the first time in a decade, mostly because millions of people went home.", "source": "UNHCR", "url": "https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf" }
     ]
   },
   "pillars": [
@@ -42,7 +42,7 @@
           "id": "newly_displaced",
           "label": "Times people were forced from home by conflict, within their own country",
           "value": "32.3M", "num": 32.3, "as_of": "2025",
-          "previous": { "as_of": "2024", "num": 20.1, "value": "20.1M" },
+          "previous": { "as_of": "2024", "num": 20.2, "value": "20.2M" },
           "worse_when": "up",
           "note": "A record, and the first year on record that conflict uprooted more people than disasters did. Iran and DR Congo account for about 60% of it.",
           "source": "IDMC, Global Report on Internal Displacement 2026",
@@ -85,7 +85,7 @@
           "value": "234M", "num": 234, "as_of": "outlook for 2027",
           "previous": { "as_of": "the 2026 outlook", "num": 239, "value": "239M" },
           "worse_when": "up",
-          "note": "The UN is asking for $37 billion to reach 148 million of them. In 2026 it reached 95 million, and 31 million people in severe need got nothing.",
+          "note": "The UN is asking for $37 billion to reach 148 million of them. In 2026 it reached 95 million, and missed 31 million people in the most severe need. The 2026 count was later raised to 253 million, and the UN says severe need has grown since.",
           "source": "UN OCHA, Global Humanitarian Overview 2027",
           "source_url": "https://humanitarianaction.info/document/global-humanitarian-overview-2027",
           "cadence": "Yearly, in December", "next_due": "2027-12-15"
@@ -109,11 +109,11 @@
         },
         {
           "id": "disasters",
-          "label": "Major natural disasters",
+          "label": "Natural disasters",
           "value": "358", "num": 358, "as_of": "2025",
           "previous": { "as_of": "2024", "num": 393, "value": "393" },
           "worse_when": "up",
-          "note": "They killed 16,607 people and affected 110 million. The 20-year average is 377 a year.",
+          "note": "They killed 16,607 people and affected 110 million. The 20-year average is 377 a year. Smaller ones count too, from 10 deaths or 100 people affected.",
           "source": "EM-DAT, 2025 Disasters in Numbers",
           "source_url": "https://files.emdat.be/reports/2025_EMDAT_report.pdf",
           "cadence": "Yearly, in spring", "next_due": "2027-05-15"
@@ -124,7 +124,7 @@
           "value": "$224B", "num": 224, "as_of": "2025",
           "previous": { "as_of": "2024", "num": 368, "value": "$368B" },
           "worse_when": "up",
-          "note": "Under the ten-year average of $266 billion, though deaths rose. The first half of 2026 came to about $112 billion.",
+          "note": "Under the ten-year average of $266 billion, though Munich Re counted more deaths: about 17,200, up from 11,000. The first half of 2026 came to about $112 billion.",
           "source": "Munich Re",
           "source_url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/natural-disaster-figures-2025.html",
           "cadence": "Twice a year, January and July", "next_due": "2027-01-20"
@@ -163,8 +163,10 @@
           "id": "autocratizing",
           "label": "Countries becoming less democratic",
           "value": "44", "num": 44, "as_of": "2025",
-          "previous": { "as_of": "2024", "num": 45, "value": "45" },
+          "previous": { "as_of": "2024", "num": 47, "value": "47" },
           "worse_when": "up",
+          "compare": "no",
+          "compare_note": "Maybe not a real improvement: V-Dem warns that its newest count can rise later, as more evidence comes in.",
           "note": "Only 18 are moving the other way. 74% of people now live in autocracies.",
           "source": "V-Dem, Democracy Report 2026",
           "source_url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
@@ -201,12 +203,12 @@
         {
           "id": "ebola",
           "label": "Confirmed Ebola cases, DR Congo epidemic",
-          "value": "13,759", "num": 13759, "as_of": "Dec 21, 2026",
-          "previous": { "as_of": "Dec 14", "num": 13346, "value": "13,346" },
+          "value": "14,141", "num": 14141, "as_of": "Dec 27, 2026",
+          "previous": { "as_of": "Dec 21", "num": 13759, "value": "13,759" },
           "worse_when": "up",
-          "note": "6,917 people have died. The WHO still rates it a public health emergency of international concern.",
-          "source": "ECDC",
-          "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+          "note": "7,139 people have died. The WHO still rates it a public health emergency of international concern.",
+          "source": "US CDC, from DR Congo’s health ministry",
+          "source_url": "https://www.cdc.gov/ebola/situation-summary/",
           "cadence": "Weekly, by hand while it lasts", "next_due": "2027-01-10"
         },
         {
@@ -224,8 +226,8 @@
   ],
   "good": [
     { "text": "Child deaths have fallen by more than half: 37 in every 1,000 children died before age five in 2024, down from 94 in 1990.", "source": "UN IGME, via Our World in Data", "url": "https://ourworldindata.org/grapher/child-mortality" },
-    { "text": "About 10% of people live on less than $3 a day, down from 43% in 1990. Progress has stalled since 2019, though, at 811 million people.", "source": "World Bank, 2026", "url": "https://www.worldbank.org/en/publication/poverty-prosperity-and-planet" },
-    { "text": "Renewables made more of the world’s electricity than coal in 2025, for the first time: 33.8% against 33.0%.", "source": "Ember, 2026", "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/" },
+    { "text": "About 10% of people live on less than $3 a day, down from 43% in 1990. The World Bank says progress has stalled since 2019, though, at 811 million people.", "source": "World Bank, via Our World in Data", "url": "https://ourworldindata.org/grapher/the-share-and-number-of-people-living-in-extreme-poverty" },
+    { "text": "Renewables made more of the world’s electricity than coal in 2025, for the first time in a century: 33.8% against 33.0%.", "source": "Ember, 2026", "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/" },
     { "text": "88% of adults could read and write in 2024, up from 86% in 2015. Among young people it’s 93%.", "source": "UNESCO, via UN SDG Report 2026", "url": "https://unstats.un.org/sdgs/report/2026/extended-report/Extended-Report-2026_Goal-4.pdf" },
     { "text": "The ozone layer is still on track for long-term recovery, even though the 2026 hole over Antarctica was the seventh largest in 48 years.", "source": "NASA, 2026", "url": "https://science.nasa.gov/earth/nasa-noaa-2026-ozone-hole-update/" }
   ]
