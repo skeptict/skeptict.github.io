@@ -8,6 +8,10 @@ baseurl: ""
 markdown: kramdown
 permalink: /posts/:year/:month/:day/:title/
 
+# Makes /feed.xml, so feed readers can subscribe
+plugins:
+  - jekyll-feed
+
 # Exclude files from processing
 exclude:
   - README.md
