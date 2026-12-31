@@ -1,6 +1,6 @@
 /* ============================================================
    Tanque Theme · skeptict.github.io
-   Newspaper layout · dark warm-charcoal · brass accent
+   Newspaper layout · brass accent · dark warm-charcoal or light warm paper
    ============================================================ */
 
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap');
@@ -42,6 +42,29 @@
   --max-w: 1280px;
 }
 
+/* Light: the same newspaper on warm paper. The mode is set in _layouts/default.html. */
+[data-mode="light"] {
+  --bg:      #faf7f1;
+  --surf-1:  #f3eee4;
+  --surf-2:  #ece5d8;
+  --surf-3:  #e3dbcc;
+
+  --border:    rgba(45,30,10,0.13);
+  --border-2:  rgba(45,30,10,0.22);
+
+  --text:    #1d1a16;
+  --muted:   #695e54;
+  --muted-2: #544b42;
+
+  --brass:     #825316;
+  --brass-bg:  rgba(130,83,22,0.08);
+  --brass-dim: rgba(130,83,22,0.38);
+
+  --green:  #1f6b42;
+  --orange: #974a08;
+  --red:    #a62f2f;
+}
+
 html { background: var(--bg); }
 body {
   background: var(--bg);
@@ -69,7 +92,7 @@ a:hover { color: var(--text); }
   padding: 24px var(--pad-x) 16px;
   border-bottom: 2px solid var(--brass-dim);
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto 1fr auto auto;
   align-items: end;
   gap: 32px;
   max-width: var(--max-w);
@@ -105,6 +128,26 @@ a:hover { color: var(--text); }
   line-height: 1.5;
 }
 .masthead .meta .accent { color: var(--brass); }
+
+/* Light/dark button. Hidden when scripts are off, since it would do nothing. */
+.mode-toggle { display: none; }
+[data-mode] .mode-toggle {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  background: none;
+  border: 1px solid var(--border-2);
+  border-radius: 5px;
+  color: var(--muted-2);
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+[data-mode] .mode-toggle:hover { color: var(--brass); border-color: var(--brass-dim); }
+.mode-toggle:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.mode-toggle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+[data-mode="dark"] .mode-toggle .moon,
+[data-mode="light"] .mode-toggle .sun { display: none; }
 
 /* ============================================================
    Mode tabs (primary nav)
@@ -148,6 +191,7 @@ a:hover { color: var(--text); }
   letter-spacing: 0.04em;
 }
 .modes .active .pill { color: var(--brass); opacity: 0.7; }
+[data-mode="light"] .modes .active .pill { opacity: 1; }
 .modes .spacer { flex: 1; }
 .modes .right {
   display: flex;
@@ -675,12 +719,14 @@ a:hover { color: var(--text); }
 @media (max-width: 880px) {
   :root { --pad-x: 22px; }
   .masthead {
+    position: relative;
     grid-template-columns: 1fr;
     gap: 8px;
     padding-top: 18px;
   }
   .masthead .tagline { text-align: left; }
   .masthead .meta { text-align: left; }
+  [data-mode] .mode-toggle { position: absolute; top: 20px; right: var(--pad-x); width: 44px; height: 44px; }
   .lead-inner { grid-template-columns: 1fr; }
   .lead h2 { font-size: 28px; }
   .article-headline { font-size: 32px; }
